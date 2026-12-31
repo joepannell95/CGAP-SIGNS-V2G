@@ -38,3 +38,9 @@ and poll: `JSON.stringify(window.__specState())`
 
 ## Log
 - Dec 31, 12:59 PM CT: b027 made (9,900 signs, X01001 to X13300).
+- Dec 31, 1:11 PM CT: b028 to b032 made (X done, first 808 late V). specsend.js, make.py and these notes pushed to branch sp2 (tools/).
+- Dec 31, 1:23 to 1:57 PM CT (wake-up 1): b033 to b047 made (late V up to V542635). 21 of 59 batches on GitHub, 207,900 signs. Chrome not connected at 1:24 PM and 1:57 PM, so nothing sent to Amazon yet. Store import: 2,141 A27 products at 1:55 PM (about 29 a minute). Joseph said yes at 1:28 PM and the theme was published at 1:35 PM.
+- Dec 31, 2:16 to 2:43 PM CT (wake-up 2): b048 to b062 made (late V done, Y up to Y102646). 36 of 59 batches on GitHub, 356,400 signs. Chrome not connected at 2:16 PM. Store import: 2,781 A27 products at 2:16 PM.
+- Dec 31, 3:04 to 3:31 PM CT (wake-up 3): b063 to b077 made (Y done, Z up to Z090981). 51 of 59 batches on GitHub, 504,900 signs. Chrome not connected at 3:04 PM.
+- Dec 31, 3:52 to 4:07 PM CT (wake-up 4): b078 to b085 made. ALL 59 BATCHES ARE ON GITHUB: 576,806 signs, 0 skipped, 8.5 GB of photos on branch sp2. Chrome not connected at 3:52 PM, so no feed has been sent. The 3:56 PM check of the A27 feeds could not be read for the same reason; it is folded into these wake-ups.
+- To send everything once Chrome is back: `window.__specAuto(Array.from({length:59},(_,i)=>'b'+String(27+i).padStart(3,'0')))` (about 70 minutes, one feed every 70 seconds).
