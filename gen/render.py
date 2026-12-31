@@ -47,13 +47,9 @@ _base={}; _pal={}
 def palette(header):
     if header not in _pal:
         band,head,_=STY[header]
-        cols=[(255,255,255),(0,0,0),INK,band,head]
-        # greys for antialiasing black text on white, and band/head blends
-        for i in range(1,12): 
-            g=round(255*i/12); cols.append((g,g,g))
-        for i in range(1,8):
-            t=i/8; cols.append(tuple(round(band[k]*(1-t)+head[k]*t) for k in range(3))); cols.append(tuple(round(band[k]*(1-t)+255*t) for k in range(3)))
-        cols=cols[:32]+[(0,0,0)]*(32-len(cols[:32]))
+        cols=[(255,255,255),(0,0,0),band,head,(64,64,64),(128,128,128),(191,191,191)]
+        cols.append(tuple(round(band[k]*0.5+head[k]*0.5) for k in range(3)))
+        cols.append(tuple(round(band[k]*0.5+255*0.5) for k in range(3)))
         p=Image.new('P',(1,1)); flat=[v for c in cols for v in c]; p.putpalette(flat+[0]*(768-len(flat))); _pal[header]=p
     return _pal[header]
 def sign(header,lines):
@@ -67,8 +63,10 @@ def sign(header,lines):
     for t,cy in zip(lines,centers):
         draw_text(d,t,W/2,cy-cap/2,cap,(0,0,0))
     return im
-def save_png(im,path,header):
-    im.quantize(palette=palette(header),dither=Image.NONE).save(path,compress_level=7)
+def save_png(im,path,header,level=6):
+    im.quantize(palette=palette(header),dither=Image.NONE).save(path,'PNG',compress_level=level,bits=4)
+def save_spec_png(sp,path,level=6):
+    sp.quantize(colors=16,method=Image.FASTOCTREE,dither=Image.NONE).save(path,'PNG',compress_level=level,bits=4)
 _sb=None
 def spec_base():
     global _sb
