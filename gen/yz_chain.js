@@ -1,0 +1,10 @@
+// Order of the store import from Dec 31 2026, 11:46 PM Central. Run in the Shopify admin Products tab after a27_shop_driver.js.
+// List of 63 files: A27 01-03, YZ 01, A27 04-20, YZ 02-43. Index = position in that list (0 to 62).
+// After a reload: load a27_shop_driver.js, run this, then window.__a27Drive(i, 62, true) where i is the file that is importing
+// (or without true to start file i). localStorage cgap_a27_next holds the next index.
+const YR = 'https://raw.githubusercontent.com/joepannell95/CGAP-SIGNS-V2G/257bcc6603975c2de053f51120567e0b22985355/';
+const ym = await (await fetch(YR + 'meta.json', { cache: 'no-store' })).json(); ym.forEach(m => m.raw = YR);
+const A = window.__a27Meta.slice(0, 20), AR = window.__a27Raw; A.forEach(m => m.raw = AR);
+window.__a27Meta = [...A.slice(0, 3), ym[0], ...A.slice(3), ...ym.slice(1)];
+const prev = window.__a27Open; window.__a27Open = async m => { if (m.raw) window.__a27Raw = m.raw; const t = await prev(m); if (/already in progress/i.test(t)) throw 'import already in progress'; return t };
+'list ready: ' + window.__a27Meta.length
