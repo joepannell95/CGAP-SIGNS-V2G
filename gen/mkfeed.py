@@ -29,7 +29,7 @@ def write(rows,bdir,out):
     sample={int(k):v for k,v in json.load(open(SJ)).items()}
     wb=openpyxl.load_workbook(T,keep_vba=True); ws=wb['Template']
     for i,r in enumerate(rows):
-        t,d,b,kw=fields(r); v=dict(sample); s=r['sku']; f=s.lower()
+        t,d,b,kw=fields(r); v=dict(sample); s=r['sku']; f=s.lower()+('-'+r['rev'] if r.get('rev') else '')
         v.update({1:s,7:t,20:f"{BASE}{bdir}/{f}.png",22:f"{BASE}{bdir}/{f}-spec.png",30:d,31:b[0],32:b[1],33:b[2],34:b[3],35:b[4],36:kw,56:s,83:('Safety' if r['h'] in ('NOTICE','SAFETY FIRST') else 'Warning'),122:4,188:14,190:11,192:2,194:8})
         assert not BAN_TEXT.search(t+' '+d+' '+kw), (s,t)
         for c,val in v.items(): ws.cell(8+i,c,val)

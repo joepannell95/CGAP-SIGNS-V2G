@@ -50,7 +50,7 @@ def who(sector):
 def slug(s): return re.sub(r'-+','-',re.sub(r'[^a-z0-9]+','-',s.lower())).strip('-')
 def product(r,bdir):
     noun=r['noun']; N=r['l1']; hdr=r['h']; nounT=noun+(' Area' if N!=noun.upper() else ''); nl=lowkeep(noun); sl=lowkeep(r['sector'])
-    reads=f"{N} / {r['l2']} / {r['l3']}"; m1,m2=tc(r['l2']),tc(r['l3']); sku=r['sku']; f=sku.lower()
+    reads=f"{N} / {r['l2']} / {r['l3']}"; m1,m2=tc(r['l2']),tc(r['l3']); sku=r['sku']; f=sku.lower(); g=f+('-'+r['rev'] if r.get('rev') else '')
     place=noun.lower().split()[-1] in PLACE_LAST
     where=f"At each way into the {nl}, where people see it before they go further." if place else f"On or right next to the {nl}."
     body=(f"<p>{m1}. This {hdr} sign from CGAP Safety reads: <strong>{reads}</strong>. Written for {sl}.</p>"
@@ -65,8 +65,8 @@ def product(r,bdir):
     tags=', '.join(['CGAP Safety',hdr,'Made in USA','8x12 Aluminum',f"Sector: {singular(r['sector'])} Signs",f"Area: {noun}",f"Industry: {industry(r['sector'])}",'Sign Wave A27','New Signs'])
     handle=f"{slug(hdr)}-{slug(nounT)}-{slug(r['l2'])}-sign-{f}"
     row1={c:'' for c in COLS}
-    row1.update({'Handle':handle,'Title':t,'Body (HTML)':body,'Vendor':'CGAP Industries','Product Category':'Business & Industrial > Signage > Safety & Warning Signs','Type':'Safety Sign','Tags':tags,'Published':'TRUE','Option1 Name':'Title','Option1 Value':'Default Title','Variant SKU':sku,'Variant Grams':'227','Variant Inventory Policy':'deny','Variant Fulfillment Service':'manual','Variant Price':'29.99','Variant Requires Shipping':'TRUE','Variant Taxable':'TRUE','Image Src':f"{BASE}{bdir}/{f}.png",'Image Position':'1','Image Alt Text':f"{hdr} {nounT} Sign 8x12",'Gift Card':'FALSE','SEO Title':seo,'SEO Description':f"{nounT} sign reads {reads}. Heavy-gauge aluminum, pre-drilled, made in the USA."[:320],'Variant Weight Unit':'oz','Status':'active'})
-    row2={c:'' for c in COLS}; row2.update({'Handle':handle,'Image Src':f"{BASE}{bdir}/{f}-spec.png",'Image Position':'2','Image Alt Text':f"{hdr} {nounT} Sign 8x12 aluminum specs"})
+    row1.update({'Handle':handle,'Title':t,'Body (HTML)':body,'Vendor':'CGAP Industries','Product Category':'Business & Industrial > Signage > Safety & Warning Signs','Type':'Safety Sign','Tags':tags,'Published':'TRUE','Option1 Name':'Title','Option1 Value':'Default Title','Variant SKU':sku,'Variant Grams':'227','Variant Inventory Policy':'deny','Variant Fulfillment Service':'manual','Variant Price':'29.99','Variant Requires Shipping':'TRUE','Variant Taxable':'TRUE','Image Src':f"{BASE}{bdir}/{g}.png",'Image Position':'1','Image Alt Text':f"{hdr} {nounT} Sign 8x12",'Gift Card':'FALSE','SEO Title':seo,'SEO Description':f"{nounT} sign reads {reads}. Heavy-gauge aluminum, pre-drilled, made in the USA."[:320],'Variant Weight Unit':'oz','Status':'active'})
+    row2={c:'' for c in COLS}; row2.update({'Handle':handle,'Image Src':f"{BASE}{bdir}/{g}-spec.png",'Image Position':'2','Image Alt Text':f"{hdr} {nounT} Sign 8x12 aluminum specs"})
     return handle,row1,row2
 def write(rows,path):
     hs=[]
