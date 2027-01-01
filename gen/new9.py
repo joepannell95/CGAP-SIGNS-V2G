@@ -25,7 +25,7 @@ for k,h,noun,ms,place,theme,img in N:
       "<li>READY TO MOUNT: Four pre-drilled corner holes for screws, rivets, bolts or zip ties on walls, doors, fences, posts and machine guards.</li>\n"
       f"<li>EASY TO READ, MADE IN USA: Bold {h} header and plain block lettering that reads from a distance. Made by CGAP Safety in Amory, Mississippi.</li>\n</ul>")
     wave='Sign Wave '+k[:3] if False else None
-    tags=', '.join(['8x12 Aluminum',f'Area: {noun}','CGAP Safety',f'For: {place}','Made in USA','Multi-Pack Available','New Signs',h,f'Theme: {theme}','Best Sellers Jan 2027'])
+    tags=', '.join(['8x12 Aluminum',f'Area: {noun}','CGAP Safety',f'For: {place}','Made in USA','Multi-Pack Available','New Signs',h,f'Theme: {theme}'])
     rr=prod(handle,title,tags,[(None,sku,227,'29.99')],None)
     seo=f"{h} {noun} {ms[0]} | CGAP Safety"; assert len(seo)<=70,seo
     rr[0].update({'Body (HTML)':body,'Vendor':'CGAP Industries','Product Category':'Business & Industrial > Signage > Safety & Warning Signs','Type':'Safety Sign','Published':'TRUE','Image Src':G+img+f+'.png','Image Position':'1','Image Alt Text':f'{h} {noun} Sign 8x12','Gift Card':'FALSE','SEO Title':seo,'SEO Description':f'{noun} sign reads {reads}. Heavy-Gauge Aluminum, pre-drilled, made in the USA.','Status':'active'})
