@@ -1,0 +1,613 @@
+Handle,Title,Tags,Option1 Name,Option1 Value,Option2 Name,Option2 Value,Variant SKU,Variant Grams,Variant Inventory Tracker,Variant Inventory Policy,Variant Fulfillment Service,Variant Price,Variant Requires Shipping,Variant Taxable,Variant Weight Unit
+zz-import-test-kit-1231-b,ZZ Import Test Kit 1231 B,ZZ Import Test,Pack Size,Single,,,ZZB-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-import-test-kit-1231-b,,,,2 Pack,,,ZZB-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-import-test-kit-1231-b,,,,5 Pack,,,ZZB-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-import-test-kit-1231-b,,,,10 Pack,,,ZZB-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-import-test-kit-1231-b,,,,50 Pack,,,ZZB-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-import-test-kit-1231-b,,,,100 Pack,,,ZZB-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-c,ZZ Pack Test C,"ZZ Import Test, Multi-Pack Available",Pack Size,Single,,,ZZC-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-c,,,,2 Pack,,,ZZC-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-c,,,,5 Pack,,,ZZC-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-c,,,,10 Pack,,,ZZC-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-c,,,,50 Pack,,,ZZC-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-c,,,,100 Pack,,,ZZC-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,ZZ Pack Test D,"ZZ Import Test, Multi-Pack Available",Clearance,6 ft 0 in,Pack Size,Single,ZZD-000-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 0 in,,2 Pack,ZZD-000-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 0 in,,5 Pack,ZZD-000-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 0 in,,10 Pack,ZZD-000-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 0 in,,50 Pack,ZZD-000-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 0 in,,100 Pack,ZZD-000-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 1 in,,Single,ZZD-001-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 1 in,,2 Pack,ZZD-001-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 1 in,,5 Pack,ZZD-001-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 1 in,,10 Pack,ZZD-001-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 1 in,,50 Pack,ZZD-001-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 1 in,,100 Pack,ZZD-001-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 2 in,,Single,ZZD-002-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 2 in,,2 Pack,ZZD-002-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 2 in,,5 Pack,ZZD-002-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 2 in,,10 Pack,ZZD-002-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 2 in,,50 Pack,ZZD-002-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 2 in,,100 Pack,ZZD-002-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 3 in,,Single,ZZD-003-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 3 in,,2 Pack,ZZD-003-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 3 in,,5 Pack,ZZD-003-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 3 in,,10 Pack,ZZD-003-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 3 in,,50 Pack,ZZD-003-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 3 in,,100 Pack,ZZD-003-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 4 in,,Single,ZZD-004-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 4 in,,2 Pack,ZZD-004-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 4 in,,5 Pack,ZZD-004-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 4 in,,10 Pack,ZZD-004-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 4 in,,50 Pack,ZZD-004-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 4 in,,100 Pack,ZZD-004-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 5 in,,Single,ZZD-005-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 5 in,,2 Pack,ZZD-005-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 5 in,,5 Pack,ZZD-005-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 5 in,,10 Pack,ZZD-005-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 5 in,,50 Pack,ZZD-005-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 5 in,,100 Pack,ZZD-005-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 6 in,,Single,ZZD-006-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 6 in,,2 Pack,ZZD-006-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 6 in,,5 Pack,ZZD-006-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 6 in,,10 Pack,ZZD-006-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 6 in,,50 Pack,ZZD-006-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 6 in,,100 Pack,ZZD-006-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 7 in,,Single,ZZD-007-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 7 in,,2 Pack,ZZD-007-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 7 in,,5 Pack,ZZD-007-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 7 in,,10 Pack,ZZD-007-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 7 in,,50 Pack,ZZD-007-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 7 in,,100 Pack,ZZD-007-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 8 in,,Single,ZZD-008-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 8 in,,2 Pack,ZZD-008-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 8 in,,5 Pack,ZZD-008-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 8 in,,10 Pack,ZZD-008-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 8 in,,50 Pack,ZZD-008-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 8 in,,100 Pack,ZZD-008-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 9 in,,Single,ZZD-009-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 9 in,,2 Pack,ZZD-009-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 9 in,,5 Pack,ZZD-009-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 9 in,,10 Pack,ZZD-009-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 9 in,,50 Pack,ZZD-009-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 9 in,,100 Pack,ZZD-009-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 10 in,,Single,ZZD-010-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 10 in,,2 Pack,ZZD-010-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 10 in,,5 Pack,ZZD-010-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 10 in,,10 Pack,ZZD-010-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 10 in,,50 Pack,ZZD-010-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 10 in,,100 Pack,ZZD-010-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 11 in,,Single,ZZD-011-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 11 in,,2 Pack,ZZD-011-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 11 in,,5 Pack,ZZD-011-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 11 in,,10 Pack,ZZD-011-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 11 in,,50 Pack,ZZD-011-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,6 ft 11 in,,100 Pack,ZZD-011-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 0 in,,Single,ZZD-012-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 0 in,,2 Pack,ZZD-012-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 0 in,,5 Pack,ZZD-012-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 0 in,,10 Pack,ZZD-012-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 0 in,,50 Pack,ZZD-012-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 0 in,,100 Pack,ZZD-012-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 1 in,,Single,ZZD-013-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 1 in,,2 Pack,ZZD-013-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 1 in,,5 Pack,ZZD-013-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 1 in,,10 Pack,ZZD-013-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 1 in,,50 Pack,ZZD-013-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 1 in,,100 Pack,ZZD-013-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 2 in,,Single,ZZD-014-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 2 in,,2 Pack,ZZD-014-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 2 in,,5 Pack,ZZD-014-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 2 in,,10 Pack,ZZD-014-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 2 in,,50 Pack,ZZD-014-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 2 in,,100 Pack,ZZD-014-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 3 in,,Single,ZZD-015-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 3 in,,2 Pack,ZZD-015-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 3 in,,5 Pack,ZZD-015-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 3 in,,10 Pack,ZZD-015-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 3 in,,50 Pack,ZZD-015-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 3 in,,100 Pack,ZZD-015-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 4 in,,Single,ZZD-016-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 4 in,,2 Pack,ZZD-016-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 4 in,,5 Pack,ZZD-016-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 4 in,,10 Pack,ZZD-016-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 4 in,,50 Pack,ZZD-016-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 4 in,,100 Pack,ZZD-016-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 5 in,,Single,ZZD-017-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 5 in,,2 Pack,ZZD-017-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 5 in,,5 Pack,ZZD-017-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 5 in,,10 Pack,ZZD-017-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 5 in,,50 Pack,ZZD-017-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 5 in,,100 Pack,ZZD-017-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 6 in,,Single,ZZD-018-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 6 in,,2 Pack,ZZD-018-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 6 in,,5 Pack,ZZD-018-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 6 in,,10 Pack,ZZD-018-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 6 in,,50 Pack,ZZD-018-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 6 in,,100 Pack,ZZD-018-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 7 in,,Single,ZZD-019-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 7 in,,2 Pack,ZZD-019-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 7 in,,5 Pack,ZZD-019-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 7 in,,10 Pack,ZZD-019-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 7 in,,50 Pack,ZZD-019-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 7 in,,100 Pack,ZZD-019-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 8 in,,Single,ZZD-020-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 8 in,,2 Pack,ZZD-020-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 8 in,,5 Pack,ZZD-020-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 8 in,,10 Pack,ZZD-020-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 8 in,,50 Pack,ZZD-020-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 8 in,,100 Pack,ZZD-020-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 9 in,,Single,ZZD-021-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 9 in,,2 Pack,ZZD-021-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 9 in,,5 Pack,ZZD-021-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 9 in,,10 Pack,ZZD-021-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 9 in,,50 Pack,ZZD-021-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 9 in,,100 Pack,ZZD-021-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 10 in,,Single,ZZD-022-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 10 in,,2 Pack,ZZD-022-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 10 in,,5 Pack,ZZD-022-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 10 in,,10 Pack,ZZD-022-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 10 in,,50 Pack,ZZD-022-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 10 in,,100 Pack,ZZD-022-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 11 in,,Single,ZZD-023-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 11 in,,2 Pack,ZZD-023-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 11 in,,5 Pack,ZZD-023-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 11 in,,10 Pack,ZZD-023-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 11 in,,50 Pack,ZZD-023-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,7 ft 11 in,,100 Pack,ZZD-023-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 0 in,,Single,ZZD-024-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 0 in,,2 Pack,ZZD-024-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 0 in,,5 Pack,ZZD-024-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 0 in,,10 Pack,ZZD-024-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 0 in,,50 Pack,ZZD-024-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 0 in,,100 Pack,ZZD-024-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 1 in,,Single,ZZD-025-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 1 in,,2 Pack,ZZD-025-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 1 in,,5 Pack,ZZD-025-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 1 in,,10 Pack,ZZD-025-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 1 in,,50 Pack,ZZD-025-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 1 in,,100 Pack,ZZD-025-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 2 in,,Single,ZZD-026-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 2 in,,2 Pack,ZZD-026-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 2 in,,5 Pack,ZZD-026-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 2 in,,10 Pack,ZZD-026-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 2 in,,50 Pack,ZZD-026-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 2 in,,100 Pack,ZZD-026-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 3 in,,Single,ZZD-027-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 3 in,,2 Pack,ZZD-027-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 3 in,,5 Pack,ZZD-027-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 3 in,,10 Pack,ZZD-027-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 3 in,,50 Pack,ZZD-027-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 3 in,,100 Pack,ZZD-027-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 4 in,,Single,ZZD-028-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 4 in,,2 Pack,ZZD-028-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 4 in,,5 Pack,ZZD-028-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 4 in,,10 Pack,ZZD-028-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 4 in,,50 Pack,ZZD-028-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 4 in,,100 Pack,ZZD-028-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 5 in,,Single,ZZD-029-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 5 in,,2 Pack,ZZD-029-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 5 in,,5 Pack,ZZD-029-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 5 in,,10 Pack,ZZD-029-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 5 in,,50 Pack,ZZD-029-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 5 in,,100 Pack,ZZD-029-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 6 in,,Single,ZZD-030-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 6 in,,2 Pack,ZZD-030-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 6 in,,5 Pack,ZZD-030-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 6 in,,10 Pack,ZZD-030-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 6 in,,50 Pack,ZZD-030-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 6 in,,100 Pack,ZZD-030-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 7 in,,Single,ZZD-031-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 7 in,,2 Pack,ZZD-031-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 7 in,,5 Pack,ZZD-031-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 7 in,,10 Pack,ZZD-031-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 7 in,,50 Pack,ZZD-031-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 7 in,,100 Pack,ZZD-031-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 8 in,,Single,ZZD-032-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 8 in,,2 Pack,ZZD-032-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 8 in,,5 Pack,ZZD-032-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 8 in,,10 Pack,ZZD-032-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 8 in,,50 Pack,ZZD-032-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 8 in,,100 Pack,ZZD-032-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 9 in,,Single,ZZD-033-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 9 in,,2 Pack,ZZD-033-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 9 in,,5 Pack,ZZD-033-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 9 in,,10 Pack,ZZD-033-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 9 in,,50 Pack,ZZD-033-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 9 in,,100 Pack,ZZD-033-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 10 in,,Single,ZZD-034-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 10 in,,2 Pack,ZZD-034-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 10 in,,5 Pack,ZZD-034-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 10 in,,10 Pack,ZZD-034-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 10 in,,50 Pack,ZZD-034-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 10 in,,100 Pack,ZZD-034-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 11 in,,Single,ZZD-035-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 11 in,,2 Pack,ZZD-035-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 11 in,,5 Pack,ZZD-035-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 11 in,,10 Pack,ZZD-035-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 11 in,,50 Pack,ZZD-035-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,8 ft 11 in,,100 Pack,ZZD-035-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 0 in,,Single,ZZD-036-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 0 in,,2 Pack,ZZD-036-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 0 in,,5 Pack,ZZD-036-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 0 in,,10 Pack,ZZD-036-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 0 in,,50 Pack,ZZD-036-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 0 in,,100 Pack,ZZD-036-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 1 in,,Single,ZZD-037-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 1 in,,2 Pack,ZZD-037-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 1 in,,5 Pack,ZZD-037-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 1 in,,10 Pack,ZZD-037-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 1 in,,50 Pack,ZZD-037-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 1 in,,100 Pack,ZZD-037-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 2 in,,Single,ZZD-038-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 2 in,,2 Pack,ZZD-038-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 2 in,,5 Pack,ZZD-038-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 2 in,,10 Pack,ZZD-038-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 2 in,,50 Pack,ZZD-038-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 2 in,,100 Pack,ZZD-038-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 3 in,,Single,ZZD-039-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 3 in,,2 Pack,ZZD-039-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 3 in,,5 Pack,ZZD-039-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 3 in,,10 Pack,ZZD-039-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 3 in,,50 Pack,ZZD-039-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 3 in,,100 Pack,ZZD-039-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 4 in,,Single,ZZD-040-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 4 in,,2 Pack,ZZD-040-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 4 in,,5 Pack,ZZD-040-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 4 in,,10 Pack,ZZD-040-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 4 in,,50 Pack,ZZD-040-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 4 in,,100 Pack,ZZD-040-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 5 in,,Single,ZZD-041-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 5 in,,2 Pack,ZZD-041-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 5 in,,5 Pack,ZZD-041-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 5 in,,10 Pack,ZZD-041-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 5 in,,50 Pack,ZZD-041-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 5 in,,100 Pack,ZZD-041-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 6 in,,Single,ZZD-042-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 6 in,,2 Pack,ZZD-042-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 6 in,,5 Pack,ZZD-042-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 6 in,,10 Pack,ZZD-042-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 6 in,,50 Pack,ZZD-042-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 6 in,,100 Pack,ZZD-042-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 7 in,,Single,ZZD-043-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 7 in,,2 Pack,ZZD-043-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 7 in,,5 Pack,ZZD-043-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 7 in,,10 Pack,ZZD-043-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 7 in,,50 Pack,ZZD-043-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 7 in,,100 Pack,ZZD-043-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 8 in,,Single,ZZD-044-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 8 in,,2 Pack,ZZD-044-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 8 in,,5 Pack,ZZD-044-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 8 in,,10 Pack,ZZD-044-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 8 in,,50 Pack,ZZD-044-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 8 in,,100 Pack,ZZD-044-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 9 in,,Single,ZZD-045-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 9 in,,2 Pack,ZZD-045-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 9 in,,5 Pack,ZZD-045-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 9 in,,10 Pack,ZZD-045-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 9 in,,50 Pack,ZZD-045-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 9 in,,100 Pack,ZZD-045-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 10 in,,Single,ZZD-046-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 10 in,,2 Pack,ZZD-046-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 10 in,,5 Pack,ZZD-046-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 10 in,,10 Pack,ZZD-046-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 10 in,,50 Pack,ZZD-046-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 10 in,,100 Pack,ZZD-046-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 11 in,,Single,ZZD-047-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 11 in,,2 Pack,ZZD-047-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 11 in,,5 Pack,ZZD-047-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 11 in,,10 Pack,ZZD-047-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 11 in,,50 Pack,ZZD-047-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,9 ft 11 in,,100 Pack,ZZD-047-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 0 in,,Single,ZZD-048-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 0 in,,2 Pack,ZZD-048-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 0 in,,5 Pack,ZZD-048-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 0 in,,10 Pack,ZZD-048-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 0 in,,50 Pack,ZZD-048-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 0 in,,100 Pack,ZZD-048-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 1 in,,Single,ZZD-049-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 1 in,,2 Pack,ZZD-049-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 1 in,,5 Pack,ZZD-049-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 1 in,,10 Pack,ZZD-049-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 1 in,,50 Pack,ZZD-049-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 1 in,,100 Pack,ZZD-049-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 2 in,,Single,ZZD-050-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 2 in,,2 Pack,ZZD-050-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 2 in,,5 Pack,ZZD-050-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 2 in,,10 Pack,ZZD-050-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 2 in,,50 Pack,ZZD-050-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 2 in,,100 Pack,ZZD-050-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 3 in,,Single,ZZD-051-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 3 in,,2 Pack,ZZD-051-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 3 in,,5 Pack,ZZD-051-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 3 in,,10 Pack,ZZD-051-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 3 in,,50 Pack,ZZD-051-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 3 in,,100 Pack,ZZD-051-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 4 in,,Single,ZZD-052-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 4 in,,2 Pack,ZZD-052-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 4 in,,5 Pack,ZZD-052-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 4 in,,10 Pack,ZZD-052-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 4 in,,50 Pack,ZZD-052-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 4 in,,100 Pack,ZZD-052-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 5 in,,Single,ZZD-053-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 5 in,,2 Pack,ZZD-053-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 5 in,,5 Pack,ZZD-053-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 5 in,,10 Pack,ZZD-053-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 5 in,,50 Pack,ZZD-053-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 5 in,,100 Pack,ZZD-053-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 6 in,,Single,ZZD-054-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 6 in,,2 Pack,ZZD-054-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 6 in,,5 Pack,ZZD-054-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 6 in,,10 Pack,ZZD-054-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 6 in,,50 Pack,ZZD-054-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 6 in,,100 Pack,ZZD-054-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 7 in,,Single,ZZD-055-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 7 in,,2 Pack,ZZD-055-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 7 in,,5 Pack,ZZD-055-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 7 in,,10 Pack,ZZD-055-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 7 in,,50 Pack,ZZD-055-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 7 in,,100 Pack,ZZD-055-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 8 in,,Single,ZZD-056-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 8 in,,2 Pack,ZZD-056-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 8 in,,5 Pack,ZZD-056-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 8 in,,10 Pack,ZZD-056-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 8 in,,50 Pack,ZZD-056-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 8 in,,100 Pack,ZZD-056-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 9 in,,Single,ZZD-057-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 9 in,,2 Pack,ZZD-057-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 9 in,,5 Pack,ZZD-057-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 9 in,,10 Pack,ZZD-057-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 9 in,,50 Pack,ZZD-057-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 9 in,,100 Pack,ZZD-057-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 10 in,,Single,ZZD-058-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 10 in,,2 Pack,ZZD-058-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 10 in,,5 Pack,ZZD-058-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 10 in,,10 Pack,ZZD-058-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 10 in,,50 Pack,ZZD-058-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 10 in,,100 Pack,ZZD-058-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 11 in,,Single,ZZD-059-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 11 in,,2 Pack,ZZD-059-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 11 in,,5 Pack,ZZD-059-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 11 in,,10 Pack,ZZD-059-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 11 in,,50 Pack,ZZD-059-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,10 ft 11 in,,100 Pack,ZZD-059-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 0 in,,Single,ZZD-060-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 0 in,,2 Pack,ZZD-060-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 0 in,,5 Pack,ZZD-060-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 0 in,,10 Pack,ZZD-060-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 0 in,,50 Pack,ZZD-060-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 0 in,,100 Pack,ZZD-060-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 1 in,,Single,ZZD-061-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 1 in,,2 Pack,ZZD-061-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 1 in,,5 Pack,ZZD-061-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 1 in,,10 Pack,ZZD-061-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 1 in,,50 Pack,ZZD-061-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 1 in,,100 Pack,ZZD-061-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 2 in,,Single,ZZD-062-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 2 in,,2 Pack,ZZD-062-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 2 in,,5 Pack,ZZD-062-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 2 in,,10 Pack,ZZD-062-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 2 in,,50 Pack,ZZD-062-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 2 in,,100 Pack,ZZD-062-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 3 in,,Single,ZZD-063-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 3 in,,2 Pack,ZZD-063-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 3 in,,5 Pack,ZZD-063-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 3 in,,10 Pack,ZZD-063-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 3 in,,50 Pack,ZZD-063-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 3 in,,100 Pack,ZZD-063-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 4 in,,Single,ZZD-064-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 4 in,,2 Pack,ZZD-064-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 4 in,,5 Pack,ZZD-064-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 4 in,,10 Pack,ZZD-064-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 4 in,,50 Pack,ZZD-064-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 4 in,,100 Pack,ZZD-064-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 5 in,,Single,ZZD-065-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 5 in,,2 Pack,ZZD-065-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 5 in,,5 Pack,ZZD-065-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 5 in,,10 Pack,ZZD-065-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 5 in,,50 Pack,ZZD-065-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 5 in,,100 Pack,ZZD-065-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 6 in,,Single,ZZD-066-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 6 in,,2 Pack,ZZD-066-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 6 in,,5 Pack,ZZD-066-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 6 in,,10 Pack,ZZD-066-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 6 in,,50 Pack,ZZD-066-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 6 in,,100 Pack,ZZD-066-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 7 in,,Single,ZZD-067-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 7 in,,2 Pack,ZZD-067-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 7 in,,5 Pack,ZZD-067-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 7 in,,10 Pack,ZZD-067-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 7 in,,50 Pack,ZZD-067-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 7 in,,100 Pack,ZZD-067-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 8 in,,Single,ZZD-068-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 8 in,,2 Pack,ZZD-068-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 8 in,,5 Pack,ZZD-068-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 8 in,,10 Pack,ZZD-068-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 8 in,,50 Pack,ZZD-068-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 8 in,,100 Pack,ZZD-068-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 9 in,,Single,ZZD-069-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 9 in,,2 Pack,ZZD-069-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 9 in,,5 Pack,ZZD-069-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 9 in,,10 Pack,ZZD-069-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 9 in,,50 Pack,ZZD-069-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 9 in,,100 Pack,ZZD-069-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 10 in,,Single,ZZD-070-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 10 in,,2 Pack,ZZD-070-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 10 in,,5 Pack,ZZD-070-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 10 in,,10 Pack,ZZD-070-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 10 in,,50 Pack,ZZD-070-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 10 in,,100 Pack,ZZD-070-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 11 in,,Single,ZZD-071-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 11 in,,2 Pack,ZZD-071-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 11 in,,5 Pack,ZZD-071-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 11 in,,10 Pack,ZZD-071-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 11 in,,50 Pack,ZZD-071-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,11 ft 11 in,,100 Pack,ZZD-071-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 0 in,,Single,ZZD-072-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 0 in,,2 Pack,ZZD-072-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 0 in,,5 Pack,ZZD-072-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 0 in,,10 Pack,ZZD-072-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 0 in,,50 Pack,ZZD-072-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 0 in,,100 Pack,ZZD-072-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 1 in,,Single,ZZD-073-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 1 in,,2 Pack,ZZD-073-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 1 in,,5 Pack,ZZD-073-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 1 in,,10 Pack,ZZD-073-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 1 in,,50 Pack,ZZD-073-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 1 in,,100 Pack,ZZD-073-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 2 in,,Single,ZZD-074-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 2 in,,2 Pack,ZZD-074-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 2 in,,5 Pack,ZZD-074-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 2 in,,10 Pack,ZZD-074-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 2 in,,50 Pack,ZZD-074-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 2 in,,100 Pack,ZZD-074-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 3 in,,Single,ZZD-075-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 3 in,,2 Pack,ZZD-075-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 3 in,,5 Pack,ZZD-075-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 3 in,,10 Pack,ZZD-075-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 3 in,,50 Pack,ZZD-075-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 3 in,,100 Pack,ZZD-075-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 4 in,,Single,ZZD-076-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 4 in,,2 Pack,ZZD-076-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 4 in,,5 Pack,ZZD-076-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 4 in,,10 Pack,ZZD-076-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 4 in,,50 Pack,ZZD-076-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 4 in,,100 Pack,ZZD-076-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 5 in,,Single,ZZD-077-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 5 in,,2 Pack,ZZD-077-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 5 in,,5 Pack,ZZD-077-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 5 in,,10 Pack,ZZD-077-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 5 in,,50 Pack,ZZD-077-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 5 in,,100 Pack,ZZD-077-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 6 in,,Single,ZZD-078-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 6 in,,2 Pack,ZZD-078-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 6 in,,5 Pack,ZZD-078-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 6 in,,10 Pack,ZZD-078-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 6 in,,50 Pack,ZZD-078-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 6 in,,100 Pack,ZZD-078-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 7 in,,Single,ZZD-079-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 7 in,,2 Pack,ZZD-079-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 7 in,,5 Pack,ZZD-079-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 7 in,,10 Pack,ZZD-079-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 7 in,,50 Pack,ZZD-079-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 7 in,,100 Pack,ZZD-079-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 8 in,,Single,ZZD-080-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 8 in,,2 Pack,ZZD-080-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 8 in,,5 Pack,ZZD-080-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 8 in,,10 Pack,ZZD-080-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 8 in,,50 Pack,ZZD-080-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 8 in,,100 Pack,ZZD-080-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 9 in,,Single,ZZD-081-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 9 in,,2 Pack,ZZD-081-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 9 in,,5 Pack,ZZD-081-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 9 in,,10 Pack,ZZD-081-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 9 in,,50 Pack,ZZD-081-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 9 in,,100 Pack,ZZD-081-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 10 in,,Single,ZZD-082-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 10 in,,2 Pack,ZZD-082-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 10 in,,5 Pack,ZZD-082-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 10 in,,10 Pack,ZZD-082-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 10 in,,50 Pack,ZZD-082-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 10 in,,100 Pack,ZZD-082-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 11 in,,Single,ZZD-083-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 11 in,,2 Pack,ZZD-083-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 11 in,,5 Pack,ZZD-083-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 11 in,,10 Pack,ZZD-083-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 11 in,,50 Pack,ZZD-083-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,12 ft 11 in,,100 Pack,ZZD-083-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 0 in,,Single,ZZD-084-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 0 in,,2 Pack,ZZD-084-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 0 in,,5 Pack,ZZD-084-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 0 in,,10 Pack,ZZD-084-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 0 in,,50 Pack,ZZD-084-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 0 in,,100 Pack,ZZD-084-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 1 in,,Single,ZZD-085-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 1 in,,2 Pack,ZZD-085-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 1 in,,5 Pack,ZZD-085-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 1 in,,10 Pack,ZZD-085-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 1 in,,50 Pack,ZZD-085-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 1 in,,100 Pack,ZZD-085-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 2 in,,Single,ZZD-086-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 2 in,,2 Pack,ZZD-086-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 2 in,,5 Pack,ZZD-086-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 2 in,,10 Pack,ZZD-086-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 2 in,,50 Pack,ZZD-086-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 2 in,,100 Pack,ZZD-086-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 3 in,,Single,ZZD-087-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 3 in,,2 Pack,ZZD-087-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 3 in,,5 Pack,ZZD-087-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 3 in,,10 Pack,ZZD-087-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 3 in,,50 Pack,ZZD-087-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 3 in,,100 Pack,ZZD-087-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 4 in,,Single,ZZD-088-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 4 in,,2 Pack,ZZD-088-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 4 in,,5 Pack,ZZD-088-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 4 in,,10 Pack,ZZD-088-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 4 in,,50 Pack,ZZD-088-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 4 in,,100 Pack,ZZD-088-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 5 in,,Single,ZZD-089-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 5 in,,2 Pack,ZZD-089-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 5 in,,5 Pack,ZZD-089-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 5 in,,10 Pack,ZZD-089-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 5 in,,50 Pack,ZZD-089-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 5 in,,100 Pack,ZZD-089-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 6 in,,Single,ZZD-090-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 6 in,,2 Pack,ZZD-090-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 6 in,,5 Pack,ZZD-090-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 6 in,,10 Pack,ZZD-090-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 6 in,,50 Pack,ZZD-090-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 6 in,,100 Pack,ZZD-090-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 7 in,,Single,ZZD-091-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 7 in,,2 Pack,ZZD-091-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 7 in,,5 Pack,ZZD-091-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 7 in,,10 Pack,ZZD-091-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 7 in,,50 Pack,ZZD-091-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 7 in,,100 Pack,ZZD-091-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 8 in,,Single,ZZD-092-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 8 in,,2 Pack,ZZD-092-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 8 in,,5 Pack,ZZD-092-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 8 in,,10 Pack,ZZD-092-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 8 in,,50 Pack,ZZD-092-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 8 in,,100 Pack,ZZD-092-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 9 in,,Single,ZZD-093-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 9 in,,2 Pack,ZZD-093-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 9 in,,5 Pack,ZZD-093-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 9 in,,10 Pack,ZZD-093-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 9 in,,50 Pack,ZZD-093-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 9 in,,100 Pack,ZZD-093-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 10 in,,Single,ZZD-094-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 10 in,,2 Pack,ZZD-094-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 10 in,,5 Pack,ZZD-094-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 10 in,,10 Pack,ZZD-094-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 10 in,,50 Pack,ZZD-094-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 10 in,,100 Pack,ZZD-094-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 11 in,,Single,ZZD-095-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 11 in,,2 Pack,ZZD-095-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 11 in,,5 Pack,ZZD-095-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 11 in,,10 Pack,ZZD-095-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 11 in,,50 Pack,ZZD-095-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,13 ft 11 in,,100 Pack,ZZD-095-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,14 ft 0 in,,Single,ZZD-096-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,14 ft 0 in,,2 Pack,ZZD-096-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,14 ft 0 in,,5 Pack,ZZD-096-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,14 ft 0 in,,10 Pack,ZZD-096-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,14 ft 0 in,,50 Pack,ZZD-096-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,14 ft 0 in,,100 Pack,ZZD-096-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,14 ft 1 in,,Single,ZZD-097-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,14 ft 1 in,,2 Pack,ZZD-097-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,14 ft 1 in,,5 Pack,ZZD-097-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,14 ft 1 in,,10 Pack,ZZD-097-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,14 ft 1 in,,50 Pack,ZZD-097-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,14 ft 1 in,,100 Pack,ZZD-097-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,14 ft 2 in,,Single,ZZD-098-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,14 ft 2 in,,2 Pack,ZZD-098-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,14 ft 2 in,,5 Pack,ZZD-098-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,14 ft 2 in,,10 Pack,ZZD-098-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,14 ft 2 in,,50 Pack,ZZD-098-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,14 ft 2 in,,100 Pack,ZZD-098-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
+zz-pack-test-d,,,,14 ft 3 in,,Single,ZZD-099-812,227,,deny,manual,29.99,TRUE,TRUE,oz
+zz-pack-test-d,,,,14 ft 3 in,,2 Pack,ZZD-099-812-2PK,340,,deny,manual,59.98,TRUE,TRUE,oz
+zz-pack-test-d,,,,14 ft 3 in,,5 Pack,ZZD-099-812-5PK,680,,deny,manual,134.95,TRUE,TRUE,oz
+zz-pack-test-d,,,,14 ft 3 in,,10 Pack,ZZD-099-812-10PK,1247,,deny,manual,254.90,TRUE,TRUE,oz
+zz-pack-test-d,,,,14 ft 3 in,,50 Pack,ZZD-099-812-50PK,5783,,deny,manual,1199.60,TRUE,TRUE,oz
+zz-pack-test-d,,,,14 ft 3 in,,100 Pack,ZZD-099-812-100PK,11453,,deny,manual,2399.20,TRUE,TRUE,oz
