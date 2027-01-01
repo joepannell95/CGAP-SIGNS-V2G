@@ -8,5 +8,7 @@ const A = window.__a27Meta.slice(0, 20), AR = window.__a27Raw; A.forEach(m => m.
 window.__a27Meta = [...A.slice(0, 3), ym[0], ...A.slice(3), ...ym.slice(1)];
 // Jan 1 2027: YZ file 01 carries 3 more signs in front (Fertilizer Storage, Battery Energy Storage Container, Asbestos Abatement Area).
 Object.assign(window.__a27Meta[3], { f: "YZ_Shopify_01_plus3.csv", n: 6003, raw: "https://raw.githubusercontent.com/joepannell95/CGAP-SIGNS-V2G/a27/fix-jan1/" });
+// Jan 1 2027: A27 file 06 (index 6) carries 34 more signs in front (snow-hidden hazards and the bed rail and lead hold signs).
+Object.assign(window.__a27Meta[6], { f: "A27_Shopify_06_plus34.csv", n: 6034, raw: "https://raw.githubusercontent.com/joepannell95/CGAP-SIGNS-V2G/a27/fix-jan1/" });
 const prev = window.__a27Open; window.__a27Open = async m => { if (m.raw) window.__a27Raw = m.raw; const t = await prev(m); if (/already in progress/i.test(t)) throw 'import already in progress'; return t };
 'list ready: ' + window.__a27Meta.length
