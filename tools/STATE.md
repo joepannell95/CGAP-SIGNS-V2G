@@ -64,3 +64,255 @@ and poll: `JSON.stringify(window.__specState())`
   `const col=n=>['Other Image URL','other_product_image_locator_'+n+'[marketplace_id=ATVPDKIKX0DER]#1.media_location']; const rows=ok.map(s=>[s,'SIGNAGE','partial_update',SIZE,ISO+s+'-mnt2.jpg',ISO+s+'-durability.jpg',BADGE,BANNER]); const text=window.__mkfeed(await window.__hdrJ(),[1,2,3,4,5].map(col),rows); const r=await window.__upload('ISO_Photos_'+ok.length+'.txt',text);`
   Expect 65 rows. Afterwards check 3 ISO listings with images-status: 6 of 6 live.
 - Dec 31, 7:25 PM CT: Google Search Console read (160K pages indexed, 181 clicks in 28 days). Numbers are in the project doc.
+
+## Evening of Dec 31: Joseph said "Continue with all. Also expand to offer 50 and 100 sign packs" (7:27 PM CT)
+Approved by him, in this order of work:
+1. Amazon small files first: Hammer Mill fix (2 files), ISO photos (1 file).
+2. Amazon Business quantity discounts on single signs: 10% at 5, 15% at 10, 20% at 20, business price = regular price. Top sellers first, then the rest. Not on packs.
+3. 50 and 100 packs, Amazon and store, on the signs that already have 2, 5 and 10 packs. Price rule used: 20% off (the store's top tier), rounded down to 5 cents: $1,199.60 and $2,399.20 on a $29.99 sign. Joseph did not name a price, so tell him.
+4. Kit descriptions (5,421): re-check against the store, send through Chrome (staged upload from the browser), keep old text for undo.
+5. Pages for the searches "marina signs", "loading dock signs", "custom safety signs".
+6. cgapenterprises.com: "24-hour shipping" and "500,000+" lines.
+Specs photo uploads were PAUSED at 7:29 PM CT after b046 (20 of 58 sent) so the files above get ahead in Amazon's line. `window.__specSend` is a pause stub; the real one is `window.__specSendReal`. To resume: `window.__specSend = window.__specSendReal; window.__specAuto(Array.from({length:58},(_,i)=>'b'+String(27+i).padStart(3,'0')))`.
+
+## EVENING Dec 31 (written 8:15 PM Central) - READ THIS FIRST AFTER A BREAK
+Joseph 7:27 PM: "Continue with all. Also expand to offer 50 and 100 sign packs". Laptop dropped off ~7:47 PM (Chrome + bridge both gone).
+Full record: project doc claude/cgap-dec31-amazon-shopify-work.md, section "Evening of Dec 31".
+
+### When Chrome is back (tabs: Seller Central 761505423, Shopify admin 761505426; do not reload)
+1. Seller Central tab: `JSON.stringify({next:__uq.items.slice(0,3).map(i=>i.label),left:__uq.items.length,running:__uq.running,stopped:__uq.stopped,log:__uq.log.slice(-5).map(l=>l.label+':'+l.ok+':'+l.rows+'@'+l.at)})`.
+   Uploaded before the drop: B2B_top_sellers(217), B2B_01..04, PACKS_50_100 (376 rows, ok, 01:45:26Z). If __uq is undefined the tab was reloaded: rebuild (helpers.js from Cache Storage cgap-tmp; al1231_lite.tsv for __skuSet/__priceOf; B2B row = [sku,'SIGNAGE','partial_update',price,'percent',5,10,10,15,20,20]; 9,900 per file; exclude /(^|-)KIT(-|$)/, /-\d+PK$/, ^CGAP-(MP\d+|PK)-, A series, 217 top sellers; skip files already in __feedlist(/B2B_Qty/)).
+2. Read results with __sumOne(batchId) for: A27_fix_HammerMill_s005/s006, ISO_Photos_65, B2B_Qty_Discounts_Top_Sellers_217, Packs_50_100_376_Amazon.xlsm, Specs_V2_b027.. (find ids with __feedlist(/HammerMill|ISO_Photos|B2B_Qty|Packs_50|Specs_V2/)).
+3. Shopify tab: store import driver state `window.__a27` / localStorage cgap_a27_next; count with productsCount tag:'Sign Wave A27'.
+4. Shopify bulk uploads (NOT proven yet). Define in the Shopify admin tab:
+   window.__stUp = async (params, rawUrl, filename) => { const r = await fetch(rawUrl); if (!r.ok) return {err:'raw '+r.status}; const txt = await r.text(); const fd = new FormData(); for (const k of Object.keys(params)) fd.append(k, params[k]); fd.append('file', new Blob([txt], {type:'text/jsonl'}), filename); let out = {bytes: txt.length, lines: txt.trim().split('\n').length}; try { const u = await fetch('https://shopify-staged-uploads.storage.googleapis.com/', {method:'POST', body: fd}); out.status = u.status; } catch (e) { out.corsErr = String(e).slice(0,120); try { const u2 = await fetch('https://shopify-staged-uploads.storage.googleapis.com/', {method:'POST', body: fd, mode:'no-cors'}); out.nocors = u2.type; } catch (e2) { out.err2 = String(e2).slice(0,120); } } return out; };
+   Steps per file: connector mutation stagedUploadsCreate(input:[{resource: BULK_MUTATION_VARIABLES, filename, mimeType:"text/jsonl", httpMethod: POST}]) -> parameters (name/value) -> __stUp(params, raw url, filename) -> bulkOperationRunMutation(mutation: "...", stagedUploadPath: <the key parameter>) -> poll currentBulkOperation(type: MUTATION).
+   Files on branch a27 (raw base https://raw.githubusercontent.com/joepannell95/CGAP-SIGNS-V2G/19acb0aed4d5e3820aba74dec2fbd9ad680bdd22/shop/):
+   a. bulk_pack_skus_107.jsonl -> mutation call($productId: ID!, $variants: [ProductVariantsBulkInput!]!) { productVariantsBulkUpdate(productId: $productId, variants: $variants) { product { id } userErrors { field message } } }   (107 products, 290 stock codes; do this small one FIRST as the test)
+   b. bulk_kit_descriptions_5421.jsonl -> mutation call($product: ProductUpdateInput!) { productUpdate(product: $product) { product { id } userErrors { field message } } }   (check the ProductUpdateInput name with graphql_schema first). BEFORE: productsCount(query:"product_type:'Safety Sign Kit' AND status:active AND updated_at:>'2027-01-01T02:05:00Z'") must be 0. AFTER: read back (ID ranges from /home/claude/live27.json ids, queries like batch_queries2.json), compare with /home/claude/final27.json; then update project doc claude/cgap-built-for-lines.md (read it first).
+   Undo copy: shop/undo_kit_descriptions_before_1231.json (= /home/claude/before27.json).
+5. cgapenterprises.com: needs a deploy path (sandbox cannot reach api.netlify.com / netlify.app). Through Chrome only if a safe way exists; else wait for Joseph to allow hosts.
+6. 40 older pack groups for 50/100 on Amazon: read each 10-pack with __listingAttrs(sku) (17 CGAP-MP10-xx-812-AL + 23 early ones; list = __pk.aud tens not in the 188), build rows like /home/claude/packs build (template SIGNAGE_PACKS_02.xlsm), upload with __ghBlob + __introBin + __submit.
+7. Hank: ask him on the live site about packs once (expect "2, 5, 10, 50 and 100").
+
+### Done this evening without the laptop
+- Store: 336 new Pack Size choices on 130 signs (50/100), verified. Plan in /home/claude/shop50/plan.json. Stock codes missing on 290 (file a. above).
+- Multi-Packs collection text + SEO. Theme commit d39c02534f1d9c937ca883f7ece8de3941c85f10 (home heading "Multi-Packs: 2 to 100 of One Sign") saved, NOT published: needs Joseph's yes for "CGAP Live v7 (related signs, custom CTA)".
+- Hank: production dpl_Fe28oJAepz3KMrBkhUVojTm4iTxR (playbook.js sha 886a1dea5162eaf78d954ea67e564c506499f52e; local /home/claude/hank/playbook.js). Doc claude/cgap-hank-code.md updated.
+- Search pages: marina collection (title, SEO, intro, manual sort, 18 pinned, 2 signs tagged "For: Marinas"), loading dock collection, ESD collection link, Custom Safety Signs page. Old text: /home/claude/seo/before.json, /home/claude/shop50/colls.json.
+- Kit descriptions: verified still valid (10 kits updated since Dec 27, descriptions unchanged); file pushed; NOT sent.
+- Seen, not changed (offer to Joseph): Shopify weights on the 5 older signs' 5/10/25 choices (4/6/10 oz) and 0 lb singles -> UPS paid rates too low on those.
+
+### Scheduled wake-ups still pending (their text is out of date; act on THIS file instead)
+- trig_014GJP9sVzDsKmJQ2pdyGP3M 8:20 PM Central Dec 31; trig_01W7Edb2YRN8joJhMA6CPVC7 10:00 PM Central Dec 31 (continues the regular chain). Never send b085. Do not restart __specAuto for all batches: b047..b084 are in __uq.
+
+### 8:20 PM Central Dec 31 one-off check (trig_014GJP9sVzDsKmJQ2pdyGP3M fired)
+- Laptop still offline: device bridge and Chrome extension both not connected (checked 8:20 PM, bridge retried once). No Amazon reads possible.
+- Store: productsCount tag:'Sign Wave A27' = 8,369 (was 6,272 at 7:14 PM), all products 437,774. File 2 of 20 keeps importing at Shopify while the laptop is off; about 3,630 left in it (ends about 10:20 PM). File 3 cannot start until Chrome is back.
+- Nothing sent, nothing changed. The 10:00 PM wake-up (trig_01W7Edb2YRN8joJhMA6CPVC7) picks it up; act on the "EVENING Dec 31" section above, not on its stored text.
+
+## LAPTOP BACK 9:41 PM Central Dec 31 (written 10:00 PM) - NEWEST, READ THIS
+- Queue __uq and store import both resumed by themselves. Order now: B2B files to 90 (PACKS_PART2 slotted in after B2B_17), then spec_b047..b084. Ends about 11:20 PM CT if awake.
+- Specs b027..b030 finished: 39,462 submitted, 39,433 clean, 0 failed; remaining = code 100470 (old title complaint: same word more than twice), not the photo. PT02 live on X01001, X07200, X13300. About 40 min per feed, so the money feeds (ids 60363020819 onward) start after b046, roughly 8 AM CT Jan 1.
+- Batch ids: HammerMill 60363/60364, ISO 60365, top sellers 60366, B2B_01..05 60367..60370+60372, PACKS_50_100 60371 (suffix 020819).
+- bulkOperationRunMutation is REFUSED by the Shopify connector (safety policy). Do not run it another way. Staged uploads themselves work from Chrome (201) but are of no use without it.
+- Stock codes: all 290 set with ordinary productVariantsBulkUpdate, read back 290 of 290.
+- KIT DESCRIPTIONS go through Shopify's own product Import (CSV: Handle, Title, Body (HTML), Overwrite ON, Publish OFF). File shop/kit_descriptions_5421.csv at commit 01be066ca8c2adb6d1b5aaee364d0799c944685f. Shopify allows ONE import at a time. Its help page warns a missing Option column can delete variants, so a test runs first on two DRAFT products.
+  Hook in Shopify tab: __between() runs when file 2 ends and before file 3: test import -> waits up to 45 min for window.__kitsGo (true = run kits, false = skip) -> kits -> file 3. State in window.__bw.
+  Before-values: zz-import-test-kit-1231 (15757824557300) DRAFT, tags Made in USA + ZZ Import Test, type Import Test, SEO "ZZ seo title"/"ZZ seo description", 1 photo, option Kit Size [Starter (4 signs), Full (6 signs)], variants 69300281540852 ZZTEST-4 107.99 24oz, 69300284031220 ZZTEST-6 161.99 36oz, body "<p>Old text with .065 aluminum.</p>". zz-import-test-kit-1231-b (15757826359540) DRAFT, tag ZZ Import Test, SEO "ZZ seo title B", variant 69300284522740 Default Title 0.00, body "<p>Old text B with .065 aluminum.</p>".
+  After kits: read all back (ranges in /home/claude/shop50/kitq.json; before-list /home/claude/shop50/kits_handles_1231.json: 5,371 kits with 1 variant, 50 with 3), compare with final27.json, variantsCount must be unchanged. Then archive/delete the two ZZ test drafts (mine) and update claude/cgap-built-for-lines.md.
+- 50/100 packs part 2: feeds/Packs_50_100_part2_58_Amazon.xlsm = 40 new rows (20 older CGAP-MP groups) + 18 rows that reword 9 names in the first file that had banned words (battery, cell, propane tank, gallons, diesel).
+  Skipped: 17 CGAP-MP10 stand-alone packs (repeats of signs already in groups), CGAP-DNG-STEAMCOND-BURN and CGAP-STORMDRAIN-CULVERT (repeats), CS-DANG-RADLIQ (title says Radioactive Liquid Handling, photo reads RADIOISOTOPE MATERIAL WAITING AREA / KEEP DISTANCE & SHIELDING / AUTHORIZED STAFF ONLY: ask Joseph).
+  Older 10-pack MAIN photos show a stack of ten; PT01 is the single sign and was used. Signs 100 and 6S-TF4S-PHJN have no per-sign specs photo on Amazon (shared one in PT02): make them one.
+- cgapenterprises.com: app.netlify.com is BLOCKED in Chrome by organization policy. Do not try another way. Needs Joseph. Live HTML spots: meta description "500,000+ safety sign designs"; stat "500,000<em>+</em>" / "Safety sign designs on Amazon"; value card "24hr" / "Shipping Guarantee" / "All products ship within 24 hours of order. No waiting on safety."; "fast shipping (24-hour guarantee)"; "24-hour shipping on all orders."
+- Check-in scheduled 10:45 PM CT (trig_01KKbrB7u3tZ31VPn3MSPyXP).
+- CORRECTION: the laptop came back 8:41 PM Central (02:41Z), not 9:41. All Z times above are right.
+- 9:19 PM CT Joseph: "The wording on the actual sign will always be what's right." Listing text follows the sign in the photo. RADLIQ fixed on store (product 9239985553652); Amazon queue got RADIOISO_TEXT (Radioisotope_Sign_Text_4.txt, 4 SKUs) and PACKS_PART3 (2 rows) after B2B_36. Read both results. He also asked what the bulk tier is (answered). Theme publish question still open (no yes yet).
+
+### 10:00 PM Central Dec 31 wake-up (old text, acted on the notes above)
+- Chrome connected. Specs b027..b036 finished: 97,685 rows, 97,657 clean, 0 rejected photos; b031..b036 fully clean. Now about 12 min per feed. b037..b040 in progress, b041..b046 queued, then HammerMill, ISO, top sellers, B2B, packs, radioisotope text (money feeds should start about midnight CT).
+- Queue: B2B_65 of 90 uploaded, 63 items left (25 B2B + 38 specs), ends about 11:20 PM CT. Nothing stopped.
+- Store import: 11,328 A27 products; file 2 ends about 10:25 PM, then the draft test runs (bw state "armed").
+- Next: 10:45 PM check-in (trig_01KKbrB7u3tZ31VPn3MSPyXP). It must also schedule the next one (every 2 hours while feeds run).
+
+### 10:31 PM Central Dec 31
+- Draft import test PASSED (only descriptionHtml changed on both; status, options, variant ids, SKUs, prices, weights, tags, SEO, photo identical). kitsGo=true set 04:31:25Z; kits import (5,421) started 04:31:43Z. Store import file 2 done (12,000 A27). File 3 starts by itself after the kits.
+- My mistake: CGAP-X21110-812 (NOTICE Visit Santa) was in the 188 families, so Packs_50_100_376 creates its 50PK and 100PK. Close_Santa_Packs_50_100.txt (qty 0) slotted into __uq after B2B_90. CHECK both read qty 0 after the packs feed has run.
+- Counts given to Joseph: store 130 signs with packs; Amazon 228 ten-pack listings = 208 different signs (19 repeats, minus Santa). 50/100 covers all 208 once Amazon approves.
+
+### 10:50 PM Central Dec 31 (answered Joseph's 10:35 PM "Yes" = pull the list of best sellers without packs)
+- List is in project doc claude/cgap-packs-to-add-list.md; raw lists in Cache Storage cgap-tmp/packs_next.json {no_packs_anywhere (57), store_only_missing (76)}; units in units90.json (ASIN can have 2 rows, one per parent: SUM them).
+- sold_skus.json (217) is an OLDER window; do not use it as "sold in the last 90 days". Current: 229 listings, 502 units, Oct 3 to Dec 31.
+- I ASKED him whether to build packs for group A (64) and B (76). Do not build until he says yes.
+- Queue: spec_b055 uploaded, 29 left. Kits still importing at 10:45 PM.
+- 10:47 PM CT check-in handled. Kits: 1,426 of 5,421 updated in 14 min, should end about 11:30 PM. Amazon: newest 100 feeds all IN_QUEUE (__feedlist only returns the newest 100); 28 uploads left, not stopped. Next check 12:45 AM CT.
+
+### 11:11 PM Central Dec 31: Joseph said YES to packs for the 64 (Amazon + store) and the 76 (store)
+- Work folder /home/claude/packs3 (mk.py, amz.py, new9.py copied to a27 gen/).
+- Shopify API refuses new choices: "Daily variant creation limit reached". So packs go through Shopify's own product Import (Overwrite ON), between the kits and file 3 of the A series.
+  Hold: window.__packHold=true in the Shopify tab keeps file 3 from starting (wraps __bwKitsDone). RELEASE with window.__packHold=false when the packs are in.
+  Runner window.__pkRun (state window.__pk3): waits for kits, runs zz_packs_step1.csv + zz_packs_step2.csv on DRAFT products (zz-import-test-kit-1231-b = option made by API first, variant 69300284522740 must survive; zz-pack-test-c = straight from Default Title; zz-pack-test-d = 100 clearance x 6). Then phase 2: window.__pkPh([{f,n,last:[[handle,count],...]},...]) with files at commit 622afc1e (shop/packs/): store_packs_single_118.csv (118 products, 708 rows), store_packs_choose_12.csv (12 products, 3,696 rows), store_new_9.csv (9 new pages for Y and Z signs that were not on the store, nw:true = publish on, overwrite off).
+  Before-state: packs3/before_products.json, choose.json. Highwall (15537595416820) already got option Pack Size=Single and the Multi-Pack tag from the API try.
+- Amazon: feeds/Packs_Best_Sellers_63_Amazon.xlsm (63 parents CGAP-PK-<ASIN>, 315 children <ASIN>-2PK..-100PK), label PACKS_BEST63 in __uq, then TITLE_FIX_2 (X37127, X04792 titles match the sign). Spinning Mill sign is not on Amazon, so 63 not 64.
+- STILL TO DO after PACKS_BEST63 finishes at Amazon: attach the 63 singles as Pack of 1 (text feed like attach.tsv: parentage child, parent CGAP-PK-<ASIN>, theme NUMBER_OF_ITEMS, number_of_items 1). List in packs3/amz63.json.
+- All 58 specs feeds uploaded by 11:20 PM.
+
+### 11:40 PM Central Dec 31: packs for best sellers
+- STORE DONE: 130 existing pages + 9 new pages, 4,458 choices read back right (window.__vf), IDs of the singles kept. 269 signs have packs. Hold released (packHold=false, pk3.go=false): file 3 of the A series should start within about 4 min (bw.state goes "kits done").
+- AMAZON: Packs_Best_Sellers_63 batch 60500020819, Title_Match_Sign_2 batch 60501020819, both IN_QUEUE. After 60500 finishes: read results, then send the attach feed for the 63 singles (packs3/amz63.json).
+- The four ZZ drafts are ARCHIVED already. The 12:45 AM wake-up text is older than this: Joseph HAS said yes to the packs. Theme publish still has no yes.
+- Still to do at 12:45: read all 5,421 kits back.
+
+### 11:48 PM Central Dec 31: Joseph said "Both" (publish theme, load the Y and Z signs)
+- THEME PUBLISHED 11:40 PM ("Multi-Packs: 2 to 100 of One Sign" is live). Done.
+- Y AND Z SIGNS: 254,589 signs in 43 files (YZ_Shopify_01..43.csv, 6,000 each), branch `yzshop` of CGAP-SIGNS-V2G, commit 257bcc66. Built by /home/claude/yz/build_yz.py from CGAP-CAST ywave Y_Shopify_08b..20b + Z_Shopify_01a..20b (old files never imported after Dec 5). Changes: own specs photo (sp2 commit 68cb41b1), Industry tag added, search titles carry both messages, 3,043 repeated titles got their third line. Left out the 9 signs made earlier tonight. No temporary or holiday signs in them.
+- Import order in the Shopify tab: window.__a27Meta now has 63 files: A27 01-03, YZ_01, A27 04-20, YZ 02-43. The running drive goes to index 19 (A27_19), then window.__yzChain starts __a27Drive(20,62). Recovery: a27 gen/yz_chain.js.
+- DO NOT take sp2 folders b052 to b084 off GitHub until all YZ files are on the store.
+- Pace 30 signs a minute: A series done about Jan 3, everything about Jan 9, laptop awake the whole time.
+- CHECK after YZ_01: 6,000 in, Active, 2 photos, 6 channels, $29.99. Count with tag Sign Wave Z.. / Y08..Y20.
+- FOUND AFTER PUBLISHING: the home page Multi-Packs row (featured_collection_xNWHEW, templates/index.json) has "disabled": true, so the heading does not show. Asked Joseph whether to turn the row on and publish. Needs his yes. Nothing edited or pending.
+- 11:47 PM: A27_03 importing, 285 in after 9 min (about 30 a minute).
+
+### 12:12 AM Central Jan 1: Joseph said yes to the home page row
+- Row switched on (commit e2ebe1a4) and theme published. No open question to Joseph now except older ones (photo audit of hand-made listings, weights on the 5 older signs' packs).
+
+### 12:45 AM Central Jan 1 check
+- KITS: 5,421 of 5,421 read back exactly right (window.__kv), 5,371 with 1 choice and 50 with 3, all buyable. Job finished.
+- AMAZON DONE (read with __sumOne(batchId); __feedlist only shows the newest 100): specs b027..b046 all clean, 0 rejected photos. Hammer Mill 149 of 149 accepted (12 live, 137 in 48 hour review). ISO photos 65 of 65, 6 of 6 photos live on the ones checked. Top sellers quantity discounts 217 of 217. B2B_01 to 05 done (01 and 05 read: 19,800 rows, 3 rows with a photo link error, see next line). PACKS_50_100: 373 of 376 accepted (3 live, 370 in review), 3 turned down.
+- 3 pack rows turned down: NH-4BZL-R1XB-50PK and -100PK (same name as another compressed gas sign) and DNG-NODRONE...-100PK (stock code over 40 characters). Fix file sent 12:55 AM: feeds/Packs_50_100_fix_3_Amazon.xlsm (new name "Compressed Gas Cylinders Projectile Hazard", new code B0GNNZHKRW-100PK). READ RESULT.
+- 3 OLD AMAZON LISTINGS HAVE NO MAIN PHOTO: CGAP-D-ASBESTOSABATEMENTAREA-812 (B0HPQZJD5G), CGAP-D-BATTERYENERGYSTORAGECO-812 (B0HPQXNVYM), CGAP-D-FERTILIZERSTORAGE-812 (B0HPQVJYC6). Their photo files are gone from Shopify and GitHub, and they are not on the store. Need new art from the listing text. TO DO.
+- B2B_06 on: in progress or queued from 60373020819.
+- A27_03: 2,290 in at 12:50 AM, ends about 2:50 AM, then YZ_01.
+
+### 1:15 AM Central Jan 1: 3 signs with no main photo, REDRAWN, WAITING ON JOSEPH'S OK (task 50)
+- Art in /home/claude/redraw3 (2000x1333 jpg, built on kits50/cgap-d-boilerroom-812.jpg from CGAP-CAST, script draw.py + mk.py): fertilizerstorage, batteryenergystorageco, asbestosabatementarea in two versions: -listing-wording (3A) and -current-hazard-wording (3B). Preview sent: four.png.
+- OSHA changed the asbestos sign wording June 1, 2016: ASBESTOS / MAY CAUSE CANCER / CAUSES DAMAGE TO LUNGS / AUTHORIZED PERSONNEL ONLY. CGAP-D-ASBESTOS-812 (B0HPQLKRMV, on store too) already has it. 3B keeps "ASBESTOS ABATEMENT AREA" on top, so it is not a duplicate. If he picks 3B: change title, bullet 1 and description on Amazon to match (title "Cancer and Lung Disease Hazard" becomes "May Cause Cancer").
+- STORE SIGN WITH A FALSE CLAIM: product 9224050147572 (handle asbestos-danger-sign-cancer-lung-disease-hazard-osha-1910-1001-compliant...) prints the OLD wording but the page says "FULLY OSHA 1910.1001 COMPLIANT, exact wording". Asked Joseph whether to redraw it with today's wording and take the claim out. Nothing changed yet.
+- After his OK: push jpgs to a branch (a27 or sp2, needs to stay up until Amazon fetches), send a small image feed (main image + specs photo + 3 shared photos), add the 3 to the store.
+
+### 1:20 AM Central Jan 1: Joseph said YES to signs 1, 2 and 3B on both sites, and to redrawing the older asbestos sign and taking its compliance claim off
+- AMAZON (both IN_QUEUE behind the packs): Main_Photos_3_Redrawn.txt batch 60503020819 (main photo + specs photo in slot 2 for FERTILIZERSTORAGE, BATTERYENERGYSTORAGECO, ASBESTOSABATEMENTAREA) and Asbestos_Abatement_Text_1.txt batch 60504020819 (new title, description, bullet 1). When done: __sumOne, then images-status should show MAIN + PT01 + PT02 + PT04 + PT05 live. Packs_50_100_fix_3 is batch 60502020819.
+- STORE: API says "Daily variant creation limit reached", so the 3 signs ride at the front of the next import file. window.__a27Meta[3] in tab 761505426 is now YZ_Shopify_01_plus3.csv (6,003 signs, branch a27 fix-jan1/). gen/yz_chain.js has the same change for recovery. After it runs, check handles danger-fertilizer-storage-sign-8x12-aluminum, danger-battery-energy-storage-container-sign-8x12-aluminum, danger-asbestos-abatement-area-sign-8x12-aluminum (Active, 2 photos, $29.99, 6 channels). Keep a27 fix-jan1/ on GitHub.
+- OLDER ASBESTOS SIGN, product 9224050147572: page text rewritten (claim gone, link to the current-wording sign added), search description and photo alt text changed, address now danger-asbestos-sign-cancer-lung-disease-hazard-8x12-aluminum with a redirect from the old one. Old text is in this chat only.
+- New art sent to Joseph: /home/claude/redraw3/asbestos-regulated-area-new.jpg (and -spec.png). NOT on the store. WAITING FOR HIS YES. When yes: swap main photo, title to "DANGER Asbestos Sign, May Cause Cancer, Wear Respiratory Protection ...", fix the description and take out the "Need the current OSHA wording?" line, add specs photo.
+- FOUND: other active store signs whose pages say "full compliance with OSHA" or "FULLY OSHA ... COMPLIANT": Methylene Chloride, Formaldehyde, Battery Room, Lead Work Area, MDA, Ethylene Oxide, Beryllium (search also Cadmium, Butadiene, Arsenic, Benzene and the rest of collection danger-regulated-area). Wording not checked against the current rules yet. Offered to Joseph, needs his yes.
+
+### 1:45 AM Central Jan 1: OSHA wording check done (Joseph's yes at 1:17 AM)
+- ASBESTOS STORE SIGN 9224050147572: new art, specs photo, title, text, search text and address are live (danger-asbestos-sign-wear-respiratory-protection-8x12-aluminum); both old addresses forward to it. Checked live. Old photo MediaImage/40734481219828 taken off the product, file kept.
+- FULL LIST is in project doc claude/cgap-osha-wording-check.md. 20 store pages say "compliant, exact wording required". 6 have wrong wording (Arsenic says ORGANIC on the website only, Beryllium, MDA, Benzene, Acrylonitrile, Silica), 4 are right (Formaldehyde, Lead, Ethylene Oxide, Cadmium), 10 claim an exact wording that no OSHA rule sets.
+- AMAZON twins: SKUs <NAME>-DANGER-812 (18 of them). ASB-DANGER-812 (B0G3SVXTLP) is the OLD asbestos wording with "OSHA 1910.1001 Compliant" in the title.
+- ART READY, NOT UP: a27 fix-jan1/reg-{arsenic,beryllium,mda,benzene,acrylonitrile,silica}-new.jpg and -spec.png. Preview sent: redraw3/fixed-osha-signs.png.
+- ASKED JOSEPH: put the 6 fixed signs up (website all 6, Amazon 4: BER, MDA, BENZENE, ACRYLONITRILE), fix the Amazon asbestos sign with the new art, and take the false claim off the other 10 on both sites. NEEDS HIS YES. Nothing on those changed yet.
+
+### 3:45 AM Central Jan 1 check
+- CHROME: the old tab group was gone. NEW TABS: Shopify Products = 761505485, Seller Central reports = 761505486 (old ids 761505426 and 761505423 are dead to us; the old tabs may or may not still be open outside the group).
+- STORE: A27 03 done 2:52 AM (18,000 A series in, exact count). YZ_Shopify_01_plus3 started 2:54 AM, ends about 6:15 AM. Checked the newest signs: Active, 2 photos, $29.99, 6 channels, Industry tag, search title. The 3 redrawn signs are live on the store (right title, 2 photos, $29.99, 6 channels). Active products 448,157.
+- LOADER: tab 761505485 runs window.__stbyGo(3) (gen/standby.js on a27). It only watches. When file 3 is all in it waits 16 min for the old tab to log "file done"; if nothing, it takes over with __a27Drive(4,62). See window.__stby and window.__a27. NEVER start __a27Drive by hand while the old tab could be alive: check localStorage cgap_a27_log first.
+- AMAZON, done and clean: B2B_02 to 18 (60368 to 60370, 60372 to 60384, 60386), 0 refused. Packs part 2 (60385): 58 rows, 18 live, 40 in the 48 hour review, 0 refused.
+- B2B_19 (60387) is next. Pace about 12.5 min a file. Rough times: radioisotope text 60405 and packs part 3 60406 about 7:30 AM, close Santa packs 60461 about 7 PM, specs b047 on after that, best seller packs 60500, titles 60501, 3 row fix 60502, redrawn photos 60503 and asbestos text 60504 about 3 AM Jan 2.
+- __sumOne is gone with the old tab. In the new tab: load helpers.js, then __psum(batch) or window.__sum1(number) -> {p,ok,oke,bad}. Codes: loop __procsum(batch).sheets['sheet2.xml'].
+- OPEN QUESTION to Joseph since 1:45 AM: the 6 fixed OSHA signs, the Amazon asbestos sign and the false claims on 10 pages. No answer yet. Do nothing on those.
+
+### 7:05 AM Central Jan 1 check
+- CHROME: the tab group was gone AGAIN (both tabs, standby included; neither wrote to the log after 2:54 AM). So tabs are being closed some time after a turn ends, not moved. NEW TABS: Shopify Products = 761505499, Seller Central reports = 761505502.
+- STORE: YZ_Shopify_01_plus3 all in at 6:14 AM: 6,003 of 6,003, no doubles. Nothing loaded from 6:14 to 7:01 AM because no tab was open. A27_Shopify_04 started 7:01:49 AM with window.__a27Drive(4,62), first signs checked. Ends about 10:25 AM.
+- HEARTBEAT: localStorage cgap_a27_beat = "<tab opened at> > <last minute alive> <phase>". On the next wake-up read it first: it shows when the tab was closed.
+- PLAN until the tabs stay open: a check-in about 20 min before each file ends (every 3 h 20 min), so a live tab is there for the hand-over. The file that is importing keeps going at Shopify without a tab.
+- RESTART RECIPE (new Shopify Products tab): eval a27_shop_driver.js, then yz_chain.js inside an async wrapper, then start the heartbeat, then __a27Drive(i,62) if file i has not started or __a27Drive(i,62,true) if it is importing. i: 4 = A27_04, 5 = A27_05 ... 19 = A27_19, 20 = A27_20, 21 = YZ_02 ... 62 = YZ_43.
+- AMAZON done: B2B_19 to 33 (60387 to 60401), 0 refused, a handful of old photo notes (100238). 33 of 90 files. Pace about 14 min a file. Rough times: radioisotope 60405 and packs part 3 60406 about 8 AM, Santa packs 60461 about 9 PM, best seller packs 60500 to asbestos text 60504 about 5 to 6 AM Jan 2.
+- OSHA question to Joseph: still no answer. Nothing changed.
+
+### 10:45 AM Central Jan 1: check-in + Joseph said YES (10:14 AM) to the OSHA sign fixes
+- CHROME: tabs close about 2 hours after the last activity (heartbeat showed 9:02 AM). NEW TABS: Shopify Products = 761505513, Seller Central = 761505516. /cgap-tmp/helpers2.js in Cache Storage has __sum1(number) and __sumRange(from,to) -> window.__S (load after helpers.js).
+- STORE LOAD: A27_04 done 10:20 AM (24,000 A series in, no doubles), A27_05 started 10:22 AM by itself, ends about 1:42 PM. NEXT CHECK 1:20 PM, recipe with __a27Drive(5,62,true).
+- OSHA, STORE DONE AND READ BACK (16 pages): 6 corrected signs have new art, own specs photo, new title and text (Arsenic 9224157593844, Beryllium 9650385912052, MDA 9224041660660, Benzene 9224159625460, Acrylonitrile 9650385879284, Silica 9650385846516). 10 pages lost the false claims (Methylene Chloride 9223987134708, Butadiene 9228728664308, Battery Room 9223992574196, Battery Charging 9223995556084, Lithium 9223997423860, Nitrogen 9224032354548, Laser 9224035664116, BSL-4 9224039923956, Valley Fever 9224046182644, UV-C 9224048050420). New addresses with redirects on Methylene Chloride, Butadiene, Battery Room, Battery Charging. Undo copy: /home/claude/osha/store_before.json.
+- OSHA, AMAZON SENT: OSHA_Signs_Photos_5.txt batch 60506020819 (ASB, BER, MDA, BENZENE, ACRYLONITRILE -DANGER-812: new main photo, and the specs photo in the slot that showed a "No Soliciting" sign) and OSHA_Signs_Text_15.txt batch 60507020819 (title, description, 7 bullets, search words for those 5 plus METH, BUTADIENE, BATTROOM, HYDRO, LITH, NITRO-CONFINED, LASER, BSL4, VALLEYFEVER, UVC). Titles left alone on LITH, NITRO-CONFINED, LASER, VALLEYFEVER, UVC (no claim in them). Old text: Cache Storage /cgap-tmp/osha_before_amazon.json. Silica is not on Amazon. Arsenic on Amazon was already right, left alone.
+- AMAZON RESULTS: B2B_34 to 48 or so (60402 to 60404, 60407 to 60417) 0 refused. Packs part 3 (60406) 2 of 2 accepted, in review. RADIOISOTOPE TEXT (60405) REFUSED 4 of 4: my header was wrong. Sent again right as Sign_Wording_Match_6.txt batch 60505020819 (radioisotope single + 2, 5, 10 packs, kayaks X37127, asbestos abatement with all 5 bullets). X04792 already reads right on Amazon.
+- LESSON: when a text feed sends any bullet, send ALL bullets, and pass columns to __mkfeed as [label, attribute] pairs.
+- SEEN: photo 51fBts46AHL (a red "No Soliciting" sign, "Great for Indoor & Outdoor") is on other old hand-made Amazon listings too. Not changed there. Offer to Joseph.
+
+### 11:00 AM Central Jan 1: "NO SOLICITING" PICTURE JOB DONE (task 54, Joseph's yes 10:34 AM)
+- CHROME LESSON: Chrome's MEMORY SAVER puts our tabs to sleep (tab id changes, page is 0x0). That is why the loader kept stopping. Store tab is now 761505539 (loader restarted with __a27Drive(5,62,true), heartbeat on). Tell Joseph: Chrome Settings, Performance, turn Memory Saver off.
+- SCAN: 2,949 Amazon listings read, 382 showed photo 51fBts46AHL (No Soliciting). 330 or so are hand-made singles, 51 CGAP-MP2/4/10 packs, 4 sets. List: Cache Storage /cgap-tmp/nosolicit_hits.txt (sku|asin|slot|main|...), titles and text in nosolicit_txt.json.
+- FASTER WAY TO SWAP PHOTOS: https://sellercentral.amazon.com/media/upload takes files named ASIN.PT02.jpg, lands in under a minute, no feed line. Hidden file input inside kat-file-upload; hand it a DataTransfer, then click "Upload N files", then "Upload More Images".
+- Specs photos were drawn in the browser from each listing's own main photo (layouts in a27 fix-jan1/base, 1500x1500). 377 files in Cache Storage /cgap-tmp/spec377/ASIN.SLOT.jpg. 5 regulated area signs skipped, they are in feed 60506.
+- RESULT: 377 of 377 uploaded, 0 failures, all APPROVED in our files, old picture gone from every one, 292 live to shoppers at 10:59 AM, rest within 24 h. Also MAIN + PT02 on B0HPQVJYC6 (Fertilizer) and B0HPQXNVYM (Battery Energy Storage Container). ASBESTOSABATEMENTAREA photo waits for feeds 60503 and 60505 so photo and words change together.
+- AT THE NEXT CHECK: recount live (loop images-status over nosolicit_hits.txt slots, expect 377 without 51fBts46AHL).
+- TABS NOW: Shopify Products 761505539 (loader + heartbeat), Seller Central 761505527 (on /listing/reports). If either is asleep (0x0) or gone, open a new tab, do not touch the old one. NEXT CHECK 1:20 PM, A27_05 ends about 1:42 PM, recipe __a27Drive(5,62,true) if the store tab is asleep.
+- NOTE: helpers2.js defines its own window.__sheet. Do not reuse that name.
+
+### 11:50 AM Central Jan 1: 322 OLDER LISTINGS CHECKED + RESEARCH REPORT 003 (Joseph's 11:30 AM message, tasks 55 to 58)
+- His words: "Yes. Also review below for guidance on checking if we have these signs and if we don't add some" (a ChatGPT style weekly research report: bed rails, lead contaminated goods, snow hidden propane tanks and skylights, snowmaking access, 8 winter ideas).
+- 322 CHECK: wording of every sign typed out in a27 fix-jan1/w322/signs.txt (index = order of window.__L: nosolicit_hits.txt minus the 5 regulated area SKUs, 4 sets and CGAP-MP packs). 59 listings did not match their sign or carried a claim. New title, description, bullets, search words SENT: Sign_Wording_Match_59.txt batch 60509020819, then Silica_Text_1.txt batch 60510020819 (fixes one line of the silica text, must run after 60509). Old text: a27 fix-jan1/undo/amazon_59_before.json. AFTER THEY RUN: read results, spot check 5 listings (title, all bullets there; 41 and 294 have 6 bullets, 52 and 212 have 7).
+- SILICA ON AMAZON: SKU 7N-2XXQ-D221 (B0G3RJJBCQ). I had written "Silica is not on Amazon", that was WRONG. New art and specs photo uploaded and approved.
+- HEXAVALENT CHROMIUM: SKU QT-0UXM-V3RA (B0G3RG1VBL) "OSHA 1910.1026 Compliant" claim comes off with 60509.
+- 5 SIGNS WITH A PROBLEM ON THE SIGN ITSELF, corrected art drawn (redraw3/five-fixed-signs.png sent to Joseph, files a27 fix-jan1/five-NAME.jpg and -spec.png). NOT LIVE. NEEDS HIS YES:
+  dryer = 0Q-6WVA-594G (B0GQVBF8XX, slot PT02), photo shows the black liquor sign of FM-S4Z4-A59K.
+  cablevault = look up index 64 of window.__L, photo shows the energized cables sign of index 36 (52-9J8R-ZXXQ and 9Y-STZL-VKEU share main photo 41tDhnUI1bL).
+  gasline = CGAP-DANGER-NATGAS-SERVICELINE-811-8x12 (B0GF6165MZ, PT02), photo shows the high-pressure pipeline sign.
+  rops = O4-8KQ8-LUOU (B0GDSPXV2H, PT02), sign says UNRESTRAINED OPERATORS REQUIRED. Also store product 9256574812404.
+  mixer = 1E-60HH-MATF (B0GQ55JXQ9, PT02), RESTISTANT. Also store product 9352248426740.
+  When yes: upload MAIN + slot through /media/upload, fix titles and text to match, swap the store photos on the two store products (check their art first).
+- NOT TOUCHED on purpose (words on the banned list in them): index 101 ozone generator, 187 chemotherapy compounding, 192 robotic work cell.
+- NEW SIGNS: 34, CGAP-A117291-812 to A117324-812 (scripts a27 gen/snow, art a27 s015). AMAZON: Snow_Hidden_33_Amazon.xlsm batch 60508020819 (33 rows, PROPANE TANK A117293 left off because "propane tank" is banned there, LP-GAS TANK A117294 goes instead). STORE: at the front of the next import file. window.__a27Meta[6] in the store tab and gen/yz_chain.js both say A27_Shopify_06_plus34.csv, n 6034, folder fix-jan1. Keep fix-jan1 and s015 on GitHub.
+- NEW COLLECTION: gid://shopify/Collection/521102983412, /collections/snow-and-ice-safety-signs, tag "Winter Safety" or title contains Snow / Thin Ice, no mouse pads, sort MANUAL. Published to the same two channels as the other collections. Not in any menu.
+- AT THE 1:20 PM CHECK, after A27_06 has started and the first signs are in (about 1:50 PM): check the 34 (Active, 2 photos, $29.99, 6 channels), then pin the 33 winter ones to the top of the collection with collectionReorderProducts (propane tank, roof skylight, loading dock edge, fire hydrant, drainage ditch first) and look at the page.
+
+### 12:40 PM Central Jan 1: FIVE CORRECTED SIGNS UP (Joseph's yes 12:27 PM, task 59)
+- AMAZON: MAIN + PT02 uploaded through /media/upload, 10 of 10 assigned and APPROVED: B0GQVBF8XX dryer, B0GF6165MZ gas line, B0GDSPXV2H rollover, B0GQ55JXQ9 hot mixer (art five-NAME.jpg), B0GQGMH5WD cable vault = his ORIGINAL art from store product 9354209001716 (CABLE VAULT ENTRY / CONFINED SPACE / SUFFOCATION HAZARD / PERMIT REQUIRED), not my redraw. Text: Five_Signs_Text_2.txt (rollover and gas line, description + 6 bullets each), batch after 60510. NEXT CHECK: photos showing to shoppers, read that batch.
+- STORE: rollover 9256574812404 (new art first, specs second, new address with redirect) and hot mixer 9352248426740 (same). Old photos MediaImage/41107924549876 and /42099181879540 taken off the pages, files kept.
+- ASKED JOSEPH: the store's Paper Machine Dryer Section page (9361774870772) shows the black liquor sign and Natural Gas Service Line page (9258674815220) shows the high-pressure pipeline sign. Same corrected art is ready. NEEDS HIS YES. Nothing changed on those two pages.
+
+### 12:50 PM Central Jan 1: dryer and gas line store pages fixed (Joseph's yes 12:45 PM, task 60)
+- 9361774870772 and 9258674815220: new art first, specs second. Old photos MediaImage/45259580047604 and /45259581358324 taken off, files kept. Gas page text has the BURIED BELOW line (old text /home/claude/osha/gas_before.json). Related sign links on other pages still use old names like "Sever Hazard Sign".
+- All five Amazon listings show the new photos to shoppers.
+
+### 2:00 PM Central Jan 1: A27_06 started, 34 new signs live on the store
+- STORE: A27_Shopify_05 done 1:45 PM, exactly 30,000, no doubles. A27_Shopify_06_plus34.csv started 1:47 PM (preview 6034), should end about 5:05 PM. Count when it ends must be 36,034 (the 34 carry the Sign Wave A27 tag too). Loader tab 761505539, Seller Central tab 761505527, both stayed awake since 10:45 AM.
+- 34 NEW SIGNS: 34 of 34 on the store: Active, 2 photos READY, $29.99, 6 channels, titles and handles as built. 32 of them carry "Winter Safety" (A117291 and A117292 do not; earlier notes said 33, 32 is right). Pinned to the top of collection 521102983412 in order (propane tank, roof skylight, loading dock edge, fire hydrant, drainage ditch, ...), page looked at, 779 products. Amazon side still waits on batch 60508.
+- AMAZON: 60418 to 60430 (B2B_48 to 60) read: 9,900 of 9,900 each, 0 refused. B2B_61 to 63 finished, not read. 64 and 65 in progress at 1:52 PM.
+- ACTION_REQUIRED on B2B_54 and later is NOT a new problem. It is code 100238 "image PT02 violates" about the OLD shared photo. It starts exactly at CGAP-V528719-812, the first sign of specs batch b047, which has not run. V528718 (b046, done) has PT02 live, V528719 and later have PT02 empty. Goes away as b047 to b084 run (60462 to 60499). Expect it on every B2B file to 90. AFTER b047 runs: check V528719 (B0HT7VW5S4) PT02 is live. If 100238 then shows in a Specs_V2 result, that IS a problem: stop and tell Joseph.
+- NEXT: 4:45 PM check, keep the loader going into A27_07, count 36,034, read 60431 on. 60461 Santa packs about 8 PM.
+- OPEN QUESTION to Joseph (12:50 PM): check all 493 website pages against their signs? No answer yet. Do nothing until he says yes.
+
+### 2:20 PM Central Jan 1: OLDER WEBSITE PAGES CHECKED AGAINST THEIR SIGNS (task 61, Joseph's yes 1:59 PM)
+- SCOPE: 585 older single sign pages (active, type Safety Sign, created before Nov 1 2026; I had told him 493). Every sign read in the browser. Wording typed out: a27 fix-jan1/s585_wording.json (index = order by createdAt, list in fix-jan1/s585.json). Work folder /home/claude/s493.
+- RESULT: 79 pages did not match. 72 NEW TITLES ARE LIVE (about 2:12 PM, read back 72 of 72, web addresses kept). 7 more need text only.
+- PAGE TEXT GOES IN BY IMPORT, NOT LIVE YET: hook gen/s493_hook.js is ARMED in the loader tab. When A27_06 ends (about 5:05 PM) it runs fix-jan1/s493_canary.csv (4 signs: 191, 236, 583, 193 with pack choices), then WAITS UP TO 30 MIN FOR window.__fxGo.
+  AT THE 4:45 PM CHECK: a) if the loader tab was reloaded, after the restart recipe also eval gen/s493_hook.js from branch a27 BEFORE __a27Drive. b) watch window.__fx (st, c). c) when st says "waiting for go": check the 4 by API (title, text, search title, and variants/prices/tags/options/photos unchanged against /home/claude/s493/snap_before.json), then set window.__fxGo=true in the tab (false = skip). d) s493_main.csv (177 rows = 75 pages with new text + 102 pages where only a related-sign link name changes) runs, about 6 to 10 min, then A27_07 starts by itself. e) read back: run the same snapshot query (see /home/claude/s493/after.py) and window.__fxCheck(main rows from fix-jan1/s493_meta.json) must say 177. Then fix the 79 main photo captions with fileUpdate (alt + img in out/fix2.json).
+  If it fails: undo copy fix-jan1/undo/store_s493_before.json. localStorage cgap_s493 = '' / canary / done.
+- The connector would not take the page text from a file ("looks like encoded data"). Do not try to get around that, use the import.
+- GUIDE PAGES: 4 pages had old sign names on 5 photo cards (manufacturing, marinas, property managers, farms). Changed in the page editor, read back exact. Undo: fix-jan1/undo/pages4_before.json.
+- FOUR PAGES WITH A WRONG PICTURE, ASKED JOSEPH, NOT CHANGED: High Voltage Powerline Corridor 9340679946484 (shows MRI IN OPERATION), Crane Power Rails 9350310854900 (shows GANTRY CRANE TRAVEL PATH), Mixer Material Hopper 9352247148788 (shows MIXER CONVEYOR SYSTEM), and Stadium Rigging Winches (s585 index 179) has the No Soliciting picture as photo 4. The right art for the first three is on Amazon (w322/signs.txt index 85, 156, 232 in window.__L order). When yes: get the main image from the Amazon listing, add it first + own specs photo, take the wrong one off (keep the file); on 179 take the picture off and add its own specs photo.
+- SEEN: about 325 of the 585 pages have no specs photo of their own sign (only the blank plate size photo). Joseph wants a specs photo on every website sign. Offer it after this.
+
+### 3:02 PM Central Jan 1: FOUR WRONG PICTURES FIXED ON THE WEBSITE (Joseph's yes 2:57 PM)
+- Powerline Corridor 9340679946484, Crane Power Rails 9350310854900, Mixer Material Hopper 9352247148788: right art first and own specs photo second (from their Amazon listings B0GNP9KQBZ, B0GPSBY9D5, B0GQ5MQ4GB, the rmImageUrl in ou-assets is the 2000 px version, Shopify takes the m.media-amazon.com link as originalSource). Wrong photos MediaImage/41919606849780, 42061865844980, 42099130925300 taken off, files kept.
+- Stadium Rigging 9347401875700: No Soliciting photo MediaImage/41972288487668 taken off (file kept), own specs photo MediaImage/49602674721012 second (drawn in the browser from its own art on fix-jan1/base/land.png: art at 255,262 size 1080x720, holes 34 in from the corners; uploaded through Shopify Files).
+- Checked on the live site. Crane Power Rails also quoted words not on the sign, so its new title and text were ADDED to fix-jan1/s493_main.csv (still 177 rows, it replaced its link-only row). 80 pages get new text now. snap_before.json photo counts updated for the three.
+- OFFERED JOSEPH: about 570 of the 585 older pages show a blank plate instead of their own sign in the specs photo (15 have their own). Needs his yes.
+
+### 3:35 PM Central Jan 1: OWN SPECS PHOTO FOR 570 OLDER PAGES (task 62, Joseph's yes 3:07 PM)
+- DONE: 570 specs photos drawn in the browser from each page's own main photo and uploaded to Shopify Files (names end -sign-specs-8x12-sNNN.jpg, NNN = s585 index; 302 is explosives-sign-specs-10x7-s302.jpg with its own 10x7 layout). All 570 open and were looked at. List: a27 fix-jan1/specs570.json (i, product id, handle, file name, caption). About 30 spare copies of the first 15 (names with a long code at the end) sit unused in Files, left there.
+- NOT ON THE PAGES YET. They go on by product import right after the text import, hook gen/s493_hook.js (armed again in the loader tab, commit 09935af2). Order when A27_06 ends about 5:05 PM: s493_canary -> waits for __fxGo -> s493_main -> s570_test.csv -> waits up to 40 min for __fxGo2 -> s570_photos.csv (570 rows, about 20 min) -> A27_07.
+- THE TEST (Shopify's help page does not say what overwrite does to photos already there): archived product zz-import-test-kit-1231 (15757824557300) has 3 photos now (49561457328372 first, then 47165356376308, 47165356409076), 2 choices "Kit Size". After s570_test.csv: it must have 4 photos, the old 3 still there, first photo still first, new one SECOND, both choices, prices, tags, search text and Archived status unchanged. ONLY THEN window.__fxGo2=true. If any photo is lost or it lands last: __fxGo2=false, and attach through the connector instead (fileUpdate referencesToAdd + productReorderMedia, in batches).
+- AFTER: window.__fxPhotos(rows of fix-jan1/s570_meta.json) should say has 570, second 570. Main photo unchanged and photo count +1 on each (compare /home/claude/s493/snap_before.json and media585.json; the four pages fixed at 3:02 PM are not in this list).
+- localStorage cgap_s570 = '' / test / done. If the loader tab was reloaded: restart recipe, then eval gen/s493_hook.js from branch a27, then __a27Drive.
+
+### 5:22 PM Central Jan 1: PAGE TEXT IN, PHOTO IMPORT TEST FAILED (GOOD THING IT WAS TESTED)
+- STORE: A27_06 done 5:07 PM, exactly 36,034, no doubles. s493_canary 4 of 4 right (only text changed), s493_main 177 of 177 in at 5:15 PM.
+- NEVER IMPORT PHOTOS BY CSV ONTO PAGES THAT ALREADY EXIST. The test on zz-import-test-kit-1231 replaced all 3 photos with the one in the file, and PERMANENTLY DELETED the photo file that was only used on that product (49561457328372). Shared files survived. __fxGo2 set false, cgap_s570 = done, A27_07 goes on. Do not use fix-jan1/s570_photos.csv or s570_test.csv.
+- INSTEAD: attach the 570 through the connector: fileUpdate (id, alt, referencesToAdd) then productReorderMedia to position 1. Lists and progress in /home/claude/s493/out/ (attach_*.txt, reorder_*.txt).
+- PROGRESS 5:35 PM: list out/T.json (i, product, photo, name). Entries 0 to 94 attached and second, checked 95 of 95 with window.__chk570(a,b) in the loader tab.
+- PROGRESS: entries 0 to 284 of out/T.json attached (5:26 PM). Next 285 on.
+- PROGRESS: entries 0 to 474 attached. Next 475 to 569.
+- PROGRESS: all 570 specs photos attached (about 5:35 PM). Next: full recheck 0 to 570, after.py comparison, 79 main photo captions from out/fix2.json.
+- DONE: all 570 specs photos on and second (570 right of 570). All 585 pages compared before/after: nothing changed except +1 photo on the 570; text right (177 of 177). 79 main photo captions updated. A27_07 started 5:21 PM.
+- Amazon B2B files through 60445 (B2B_75) all 9,900 of 9,900.
+
+## 5:40 PM Central Jan 1: PHOTOS DONE, CHECK-IN CLOSED
+- 570 specs photos on (second), 570 of 570 verified; 585 pages compared, nothing else changed; 79 captions done; looked at live pages (MRI Zone IV and 4 others) OK.
+- Amazon: 60418 to 60449 (B2B_48 to 79) all 9,900 of 9,900. 60450 (B2B_80) and later not finished at 5:38 PM. B2B ends at 60460 (B2B_90). Then 60461 Santa packs, 60462 to 60499 specs b047 to b084, 60500 to 60511 small files.
+- Store: A27_07 (index 7) started 5:21 PM, ends about 8:35 PM, count then 42,034. Next A27_08 by itself.
+- Next check scheduled 8:15 PM Central.
+- STILL OPEN: see task list; spare photo copies in Shopify Files need Joseph's yes to delete.
