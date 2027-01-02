@@ -472,3 +472,14 @@ Full record: project doc claude/cgap-dec31-amazon-shopify-work.md, section "Even
 - WEBSITE: gen/fix_hook.js on a27 (load AFTER driver, yz_chain, hide_hook, in an async wrapper with "return" before 'fix hook armed'). List is now 76 files, LAST INDEX 75: index 10 A27_10_w, 11 to 14 FixOn_01 to 04, 15 to 23 FixNew_01 to 09, 24 on = A27_11_w to YZ_43_w. Drive(10,75,true).
   After A27_10_w it runs a 4-page test (FixOn_test4.csv: a000005, a008497, y008651, y159794), then waits up to 3 hours for window.__fixGo=true. CHECK THE 4 through the connector first: status ACTIVE, 6 channels, price 29.99, 2 photos (r3), new title and text, one variant. Then set __fixGo=true.
 - Time: 60,355 at about 31 to 45 a minute is 22 to 32 hours on the website.
+
+## 12:30 PM Central, Jan 2 2027
+- TABS: store 761505661, Seller Central 761505667, Gmail sign-in 761505662 (NOT signed in). They die about 2 hours after the last turn.
+- STORE: A27_10_w in (57,260 with the A27 tag, exact). 4-page test PASSED (A000005, A008497, Y008651, Y159794: ACTIVE, 6 channels, $29.99, one choice, 2 new photos, new title, text, tags and search text). __fixGo set 12:23 PM, cgap_fix = 'go'. FixOn_01.csv started 12:24 PM. Order after it: FixOn_02 to 04, FixNew_01 to 09, then A27_11_w on. Drive ends at index 75.
+  Known and left: pages that existed keep their old web address, so some addresses still carry the old words (caution-seam-closer-stand-clear-when-cycling...).
+- AMAZON: Corrected_Wording_1 (60534) 9,900 of 9,900, no errors. A017047 looked up in Manage Inventory: new photo and title showing. Stock_Corrected_1 sent 12:22 PM (60541020820). Files 2 to 7 (60535 to 60540) running.
+- AUTOMATIC STOCK: window.__strun in tab 761505667 sends Stock_Corrected_n by itself once Corrected_Wording_n is finished, leaves out refused signs, and HOLDS a file with more than 150 refused. Log window.__stlog and localStorage cgap_stlog.
+- BEST SELLER PACKS: singles linked, 63 of 63.
+- ANOTHER CHAT is working on the store too today: categories, guide pages and article search titles (project doc claude/cgap-google-questions.md). Don't touch those.
+- WAITING ON JOSEPH: the 25,029 misfit signs (asked 2:55, 6:30, 8:20, 11:32 AM), Gmail sign-in.
+- Next: 2:10 PM check, trig_01XtycoMJZvWtheiYuYF93TD.
