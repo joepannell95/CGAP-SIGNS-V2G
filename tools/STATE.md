@@ -447,3 +447,20 @@ Full record: project doc claude/cgap-dec31-amazon-shopify-work.md, section "Even
   OPEN: titles at 75 characters repeat on 66,542 of 79,361 signs, because two instructions don't fit. Needs a shorter pattern before any feed.
 - STILL WAITING ON JOSEPH: 25,029 misfit signs (asked 2:55 and 6:30 AM), Gmail sign-in, the samples.
 - Next: 12:20 PM check.
+
+## 11:05 AM Central, Jan 2 2027 (Joseph said "Yes" at 10:41 AM to the corrected samples)
+- HIS YES = draw the corrected signs. NOT a yes to put them back on sale, and NOT a yes on the 25,029 second group. Ask for each.
+- CHROME: tabs had died again (store tab last alive 10:15 AM). NEW TABS: store 761505661, Gmail sign-in 761505662 (card sent 10:43 AM, no answer, NOT signed in), Seller Central 761505667.
+- STORE: hiding DONE 9:39 AM, 18,731 of 18,731 (drafts 18,732). A27_10_w started 9:41 AM, about 34 a minute, driver restarted 10:42 AM with __a27Drive(10,62,true).
+- PACKS: Attach_Best_Sellers_Singles_63.txt 63 of 63 in.
+- WORDING TIGHTENED before drawing: noise only on loud machines and never DANGER, "starts automatically" only on machines that do, high voltage always DANGER, amputation and crush only on heavy machines. Now 60,355 of the 64,992 come back, 4,637 stay down. Checked: all unique, every danger answered, every line fits the machine by the rules.
+- DRAWING: /home/claude/fixart/draw.py, branch fix2 of CGAP-SIGNS-V2G, folders f001 to f013 (5,000 each), names sku-r3.png and sku-r3-spec.png. rows.json, text.json (titles, bullets, store titles), src.json in /home/claude/fixart.
+- AMAZON TEXT FILES: fix2 amz/fix_1.json to fix_7.json (60,353 rows, EV Battery Room and Shooting Range left out for watch words), script amz/send.js: __fix(n) = Amazon file check only, __fix(n,true) sends text and photos, stock stays 0. Titles 75 characters or less, 335 or fewer repeats. NOT SENT.
+- STORE FILES: fix2 shop/FixOn_01 to 04 (18,693 pages that exist, same address, photos replaced, back to active) and FixNew_01 to 09 (41,662 new pages). meta.json has the list. NOT LOADED. Test 4 of FixOn first (import replaces the photos, which is what we want here).
+- STOCK when they go back: offer 200 instead of 10,000.
+- ACRYLONITRILE: Amazon kept the same stored photo id, so the 6:21 AM try changed nothing. A fresh square copy went up 11:03 AM.
+
+## 11:25 AM Central, Jan 2 2027
+- ALL 60,355 CORRECTED SIGNS DRAWN and pushed (branch fix2, 13 folders, 120,710 photos, none missing). 24 random ones looked at, fine.
+- Amazon's file check run on Corrected_Wording_7 and _1 (check only, nothing sent). See send.js.
+- WAITING FOR JOSEPH'S YES to put them back. Order when he says yes: (1) Amazon text and photos, __fix(1..7,true), stock still 0; (2) read results, look at 5; (3) stock feed quantity 200, handling 2; (4) store: test 4 pages of FixOn_01 first, then FixOn 1 to 4, then FixNew 1 to 9, one import at a time in the loader, after the file that is loading.
