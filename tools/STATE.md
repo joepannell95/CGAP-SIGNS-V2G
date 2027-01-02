@@ -376,5 +376,13 @@ Full record: project doc claude/cgap-dec31-amazon-shopify-work.md, section "Even
 - STORE: A27_08 at 47,302 of 48,034 at 11:33 PM, ends about 11:57 PM. Loader awake.
 - AMAZON: specs b047 to b062 (60462 to 60477) finished: 150,000 or so rows, all accepted but 2. V528719 (B0HT7VW5S4) PT02 is live. b063 on still in line, about 20 min a file, b084 about 6 to 7 AM, then 60500 to 60511, then the 12 A series discount files.
 - CODE 100238 in 60476 (b061): one sign, CGAP-Y091109-812 (B0HTS9M4SM, NOTICE Guest Parking). Looked at: the photo is ordinary, PT02 is live, listing Active. Not a pattern (1 of about 9,600). Nothing stopped.
-- 99300 in 60467 (b052): CGAP-V606751-812 (B0HT8Z7P8M), Amazon does not like a claim in its old bullets and description. Listing Active, photo live. It is in the V584 to V609 cut-off group, so fix its text with those if Joseph says yes.
+- 99300 in 60467 (b052): CGAP-V606751-812 (B0HT8Z7P8M), Amazon does not like a claim in its old bullets and description. Listing Active, photo live. (It is NOT one of the cut-off signs, its wording is whole. New text sent with Full_Wording_112, see below.)
 - NEXT: 12:15 AM reminder (water kits) also counts A27_08 (48,034) and sees A27_09 running, then set the next loader check.
+
+## 11:50 PM Central, Jan 1 2027: CUT-OFF SIGNS ON AMAZON (Joseph's yes 11:36 PM, task 68)
+- 112 of the 149 signs are on Amazon, all Active at $29.99. The other 37 were never listed there. Numbers and ASINs: /home/claude/cut/asin.json. All 112 new signs were looked at, every line complete.
+- PHOTOS: new MAIN and PT02 (specs) for all 112 through /media/upload, 224 assigned, 0 failures (sent 11:38 to 11:44 PM). Files: sp2 branch cut112/ASIN.MAIN.jpg and ASIN.PT02.jpg. First sign B0HT94B9V1 went live within minutes. merchantImageIsLive false = still waiting to show. Specs files b050 to b052 (old art) had already run, so nothing will put the old photo back.
+- TEXT: Full_Wording_112.txt, batch 60524020820, in line behind the specs files. 111 of the 112 (title, 5 bullets, description, search words, both photo links) + CGAP-V606751-812 (text only). Text has no warranty line, same pattern as the A series. Source cut112/text.json, old text cut112/amazon_before.json (undo).
+- LEFT ALONE ON PURPOSE: text of CGAP-V604156-812 (Turbine Inlet Fogging Rack): "fogging" is on Amazon's watch word list and is on the sign. Photos were changed. V603039 says "wireless sites" instead of "cell sites".
+- CHECK IN THE MORNING: 112 rows in 60524020820, images-status for all 112 in window.__cutL (MAIN and PT02 true), titles on 3 of them through __ed.
+- amazon.com shopping pages are blocked in Chrome for Claude. Use the Seller Central image status instead, do not try another way.
