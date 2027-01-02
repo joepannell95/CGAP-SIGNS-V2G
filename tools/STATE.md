@@ -341,3 +341,21 @@ Full record: project doc claude/cgap-dec31-amazon-shopify-work.md, section "Even
 
 ## 9:10 PM Central Jan 1: Joseph asked "What's next"
 - Found still open from Dec 24 (doc cgap-product-page-recommendations-and-counts.md, section 13): signs V584 to V609 with the last line cut off are fixed on the store but STILL LIVE on Amazon with the cut-off wording (checked V589486 B0HT94B9V1 "Do Not Exceed", V604156 B0HT9C1ZKR "Isolate and Relieve"). List and new art: CGAP-SIGNS-V2G branch everyday-signs, gen/wording. Offered: new main photo, new specs photo, title, bullets, description, search words. WAIT for his yes. Their specs batches (about b050 to b052) are running now with the old art, so PT02 must be redone too.
+
+## 9:45 PM Central, Jan 1 2027: WATER AND WASTEWATER KITS (Joseph's 9:09 PM request)
+- 32 new kits built from signs already in the catalog. Plan and words: /home/claude/water/kits.py, wcopy.py, build.py, built.json (handle, title, sku, price, img id, seo). Photos drawn in Chrome from the real sign photos and uploaded to Shopify Files (42 files named *-safety-sign-kit-*-signs.jpg; two kits use the "-set.jpg" version: water-system-gate-and-fence, non-potable-water; their first versions are 2 unused spares).
+- Shopify API would not create products ("Daily variant creation limit reached"), so the 32 kits ride at the front of A27 file 09: a27 branch fix-jan1/A27_Shopify_09_plus32.csv (6,032), already set in the Products tab (window.__a27Meta index 9) and in gen/yz_chain.js. They import as DRAFTS with no photo.
+- AFTER file 09 starts (about midnight Central) and the kits exist: run /home/claude/water/finish.py to print the mutations: photos attached (fileUpdate referencesToAdd: kit photo + generic specs photo 48029000401140), status ACTIVE + join collection 515442147572, check photo order, then reorder the collection (page/order.json), publish page 171096834292 (handle water-wastewater-manager-sign-kits, hidden now), add menu links, link from the old industry page and Hank.
+- Kit page script: CGAP-CAST branch water-kits-page, commit 07f4c53, webpages/kits.js.
+- Done: 15 old water kits plus generator kit weights fixed; specs photo added to 9 water kits; generator kit joined the water kits page.
+- Contact list: EPA public water system records read in Chrome tab 761505595 (data.epa.gov): MS, AL, TN. 1,629 named contacts with email. NOTHING SENT. Joseph must approve the first email and first batch.
+- Clock note: Chrome on the laptop shows Eastern time. Central is one hour earlier.
+
+## 9:55 PM Central, Jan 1 2027: water kits, what is ready for the 12:15 AM check
+- finish.py is written and tested on stand-in data. Steps: `python3 finish.py q` prints the query (text also in q_finish.txt); save the answer to a file; `python3 finish.py go <file>` checks all 32 (handle, title, price, text, weight) and prints four documents to send in order: A photos, B photo order, C status ACTIVE + join collection, D collection order (page/order.json).
+- Check channels: the 9 older water kits are on 5 channels. Match that.
+- Then: pageUpdate 171096834292 isPublished true; look at it live in Chrome (new tab, phone width too); old industry page 139006116084 gets page/old_industry.html (the text before is in ref/old_industry_before.json); collection 515442147572 gets a link to the page at the top of its text, and a search title and description. NO menu edit needed: the header menu already points at the collection and at the old industry page, and both will link to the new page.
+- Hank: add one line about the page if his product data does not pick the kits up by itself.
+- Contact list: private Sheet "CGAP water and sewer contacts", artifact 54a5febf-9752-41fa-8e6c-23f496add7f3 (link id BTG3VBFK6wC2jsjzcX5gDY), node c5b68d42-d6af. 1,629 rows; First 25 near Amory; 265 marked Skip; NALGW on Hold (ClearSpan client). Built by water/parse_contacts.py, clean.py, sheet.py. EPA tab is closed.
+- Names checked: Kevin Tate is Amory's Water Treatment Plant Supervisor (city staff directory); Dwight Stevens won Aberdeen mayor in 2025 (WCBI).
+- Email draft is in project doc claude/cgap-water-kits.md. NOTHING SENT. Needs Joseph's OK, a mailing address for the bottom, and a CGAP mailbox.
