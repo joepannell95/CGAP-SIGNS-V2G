@@ -10,5 +10,11 @@ window.__fix = async (n, send) => {
   if ((await window.__feedlist(new RegExp(name))).length) return 'already sent';
   if (!send) { const x = await window.__intro(name, t); return 'check only: rows ' + x.j.rowCount + ' of ' + rows.length + ' alerts ' + JSON.stringify(x.j.alerts || null).slice(0, 300); }
   return JSON.stringify(await window.__upload(name, t)); };
-// __fixStock(n): quantity 200, handling 2, only after Joseph says to put them back on sale
+// __fixStock(n,skip): quantity 200, handling 2 for file n. Joseph said yes to putting them back on sale Jan 2 2027, 11:22 AM. skip = Set of SKUs whose new text or photos were refused.
+window.__fixStock = async (n, skip) => {
+  const R = await (await fetch('https://raw.githubusercontent.com/joepannell95/CGAP-SIGNS-V2G/fix2/amz/fix_' + n + '.json', { cache: 'no-store' })).json();
+  const A = 'fulfillment_availability#1.', C = [['Fulfillment Channel Code (US)', A + 'fulfillment_channel_code'], ['Quantity (US)', A + 'quantity'], ['Handling Time (US)', A + 'lead_time_to_ship_max_days']];
+  const rows = R.filter(r => !(skip && skip.has(r[0]))).map(r => [r[0], 'SIGNAGE', 'partial_update', 'DEFAULT', '200', '2']), name = 'Stock_Corrected_' + n + '_of_7.txt';
+  if ((await window.__feedlist(new RegExp(name))).length) return 'already sent';
+  window.__H = null; return rows.length + ' ' + JSON.stringify(await window.__upload(name, window.__mkfeed(await window.__hdrJ(), C, rows))); };
 'fix ready'
