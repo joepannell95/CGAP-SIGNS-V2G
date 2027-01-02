@@ -386,3 +386,14 @@ Full record: project doc claude/cgap-dec31-amazon-shopify-work.md, section "Even
 - LEFT ALONE ON PURPOSE: text of CGAP-V604156-812 (Turbine Inlet Fogging Rack): "fogging" is on Amazon's watch word list and is on the sign. Photos were changed. V603039 says "wireless sites" instead of "cell sites".
 - CHECK IN THE MORNING: 112 rows in 60524020820, images-status for all 112 in window.__cutL (MAIN and PT02 true), titles on 3 of them through __ed.
 - amazon.com shopping pages are blocked in Chrome for Claude. Use the Seller Central image status instead, do not try another way.
+
+## 12:05 AM Central, Jan 2 2027: WORDING CHECK (Joseph's 11:51 PM message, another AI's review: hazard and instruction lines do not match)
+- HE IS RIGHT AND THE CAUSE IS OURS: waves Y (155,350), Z (157,486) and A (117,290) were made by pairing every hazard line with every second line. Older waves carry one message per sign (V, X) or hand-written lines (W, N, I, C, GEN, CGAP-D, water kits) and do not have this pairing.
+- DRAFT RULES: a27 branch rules/rules.py (hazard type, which instruction answers it, signal word). Score of all 430,126: 64,992 flagged = 11,519 wrong protection (noise + guards, crush + safety shoes), 30,421 general line that does not answer the danger (starts automatically + inspect), 15,658 two dangers and no instruction, 7,394 right pair but CAUTION on something that can maim. List: rules/flagged_64992.json. NOT approved by a safety professional.
+- STORE LOADER CHANGED: files 9 to 62 now come from a27 shop-w/ (commit 1a6e4cdc...), 46,261 flagged signs held back, 271,650 to load. window.__a27Meta already changed in the tab, yz_chain.js updated, so the restart recipe is the same. FILE 9 IS NOW A27_09_w.csv, 4,367 products (32 kits + 4,335 signs). Tag count after it: 52,369 (not 54,034).
+- ALREADY ON THE STORE: 18,585 flagged (A 1 to 48000, Y 1 to 58000, YZ file 1).
+- SALES: 217 different signs sold on Amazon in the 90 day list (sold_skus.json), 97 older hand-made, 60 X, 29 V, 10 N, 9 I, 3 W, 3 C, 1 GEN, only 5 from Y and Z, none of those 5 flagged.
+- HAND-MADE 322 READ AGAIN FOR THIS: 2 need a better line: index 118 HUMP YARD OPERATIONS (moving cars + eye-hand-foot protection) and 274 GANTRY LIFT IN HOME WORKSHOP (loads may drop + wear hardhat under hoist). Water kits: all 208 signs read, each names the danger and the action.
+- ASKED JOSEPH: close the 64,992 on Amazon (quantity 0) and set the 18,585 on the store to draft, then bring each back with corrected wording. WAIT for his yes. No new sign waves until the rules are approved.
+- AMAZON TITLE RULE FOUND: since July 27 2026 titles must be 75 characters or less, longer ones get rewritten by Amazon's AI. Ours run about 130 to 190. Use short titles on the fix files.
+- AMAZON QUANTITY 10,000: offered 200.
