@@ -316,3 +316,28 @@ Full record: project doc claude/cgap-dec31-amazon-shopify-work.md, section "Even
 - Store: A27_07 (index 7) started 5:21 PM, ends about 8:35 PM, count then 42,034. Next A27_08 by itself.
 - Next check scheduled 8:15 PM Central.
 - STILL OPEN: see task list; spare photo copies in Shopify Files need Joseph's yes to delete.
+- 6:05 PM: 30 spare photo copies deleted from Shopify Files on Joseph's yes (6:03 PM). None was in use. Nothing left open there.
+
+## 7:25 PM Central Jan 1: PACK WEIGHTS ON 5 SIGNS + SNOW LINK (Joseph YES 7:14 PM)
+- Weights set to 4 oz per sign + 4 oz box on single/5/10/25 of products 9223987134708, 9223992574196, 9224035664116, 9224037990644, 9224048050420 (were 2/4/6/10 oz). 35 of 35 choices read back right. Before: /home/claude/menu101/weights_before.json.
+- Header menu main-menu-v2: new link "Snow & Ice Signs" under Products > Shop (item 695640162548), through the admin menu editor. 275 -> 276 links, all others identical. Before: /home/claude/menu101/before.json. Live and opens.
+- FOUND, NOT CHANGED (asked Joseph): same low pack weights on 13 more older signs; most older singles are 0, 2, 6 or 16 oz instead of the store's 8 oz. List: /home/claude/menu101 (bad_old.json).
+
+## 7:32 PM Central Jan 1: STORE WEIGHTS DONE, AMAZON BOX SIZE ANSWERED
+- 619 store weights fixed on 580 older pages (Joseph YES 7:17 PM). 1,074 of 1,074 right. Undo data /home/claude/weights/before.json.
+- Joseph asked if every Amazon sign defaults to 14x11x2. Listings: 711 of 711 sampled yes. Buy Shipping preferences: 0 package types saved, new orders come up blank. ASKED: save a 14x11x2 box in Buy Shipping preferences (wait for his yes).
+- Amazon throttles edit-v2 reads (HTML page instead of JSON) when several run at once. All my samplers in tab 761505527 are stopped.
+
+## 8:25 PM Central Jan 1 check-in
+- B2B_80 to 90 (60450 to 60460) all accepted, 0 refused. ALL 90 catalog discount files are in. (60460 = 5,751 rows.)
+- 60461 Close_Santa_Packs REFUSED (2 of 2, my header). Santa 50 and 100 packs (B0HYND1YDQ, B0HYNCGCJL) were Active with 10,000. Set to 0 by hand in Manage Inventory at 8:19 PM; listing data reads back 0.
+- AMAZON COUNT: Manage Inventory shows 1,015,212 listings, 1,014,643 Active (kits and packs included). A series shows Active. Business price "Set" = none yet on A series.
+- A series discounts: building 12 files B2B_Qty_Discounts_A27_NN_of_12.txt in tab 761505527 (window.__aq, localStorage cgap_aq_log), one each 75 s from about 8:24 PM. They land behind 60511 in the queue.
+- WARNING: window.__H in that tab had been overwritten with other data. Before any feed set window.__H=null, and columns as [label, attribute].
+- Specs b047 to b051 (60462 to 60466) in progress.
+- 8:40 PM: A27_07 done 8:37 PM, 42,034 exact. A27_08 (index 8) started 8:39 PM, ends about 11:55 PM, count then 48,034. Santa packs read Out of stock, 0. All 12 A27 discount files sent (60512020820 to 60523020820, suffix is now 020820). Next check 11:33 PM.
+- WAITING ON JOSEPH: save a 14 x 11 x 2 box in Amazon Buy Shipping settings (asked 7:32 PM, no answer yet).
+- 9:05 PM: Buy Shipping box "Sign box 14x11x2" SAVED (Joseph YES 9:02 PM). Picked by itself on a new order. DONE, skip item 3 of the 11:33 PM reminder.
+
+## 9:10 PM Central Jan 1: Joseph asked "What's next"
+- Found still open from Dec 24 (doc cgap-product-page-recommendations-and-counts.md, section 13): signs V584 to V609 with the last line cut off are fixed on the store but STILL LIVE on Amazon with the cut-off wording (checked V589486 B0HT94B9V1 "Do Not Exceed", V604156 B0HT9C1ZKR "Isolate and Relieve"). List and new art: CGAP-SIGNS-V2G branch everyday-signs, gen/wording. Offered: new main photo, new specs photo, title, bullets, description, search words. WAIT for his yes. Their specs batches (about b050 to b052) are running now with the old art, so PT02 must be redone too.
