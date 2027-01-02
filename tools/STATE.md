@@ -359,3 +359,8 @@ Full record: project doc claude/cgap-dec31-amazon-shopify-work.md, section "Even
 - Contact list: private Sheet "CGAP water and sewer contacts", artifact 54a5febf-9752-41fa-8e6c-23f496add7f3 (link id BTG3VBFK6wC2jsjzcX5gDY), node c5b68d42-d6af. 1,629 rows; First 25 near Amory; 265 marked Skip; NALGW on Hold (ClearSpan client). Built by water/parse_contacts.py, clean.py, sheet.py. EPA tab is closed.
 - Names checked: Kevin Tate is Amory's Water Treatment Plant Supervisor (city staff directory); Dwight Stevens won Aberdeen mayor in 2025 (WCBI).
 - Email draft is in project doc claude/cgap-water-kits.md. NOTHING SENT. Needs Joseph's OK, a mailing address for the bottom, and a CGAP mailbox.
+
+## 10:15 PM Central, Jan 1 2027: water page has a counter now
+- Joseph 10:01 PM: email must ask for nothing, "The website should handle everything." Email draft 3 is in claude/cgap-water-kits.md. NOTHING SENT.
+- Page 171096834292 (still hidden) opens with a count list (ul data-kit-count), script CGAP-CAST water-kits-page commit fa20efe42cbafd383e94957b6fcad5b233c2df25. Source water/page/body.html, kits.js, test t2.py. Total checked against the real PO Quote Builder: 6 wells, 4 tanks, 1 chemical room = $1,550.31 on both.
+- URL redirect /water goes to the page. At 12:15 check after publishing: open cgapindustries.com/water, count list shows 9 rows (2 need the new 24 sign kits), press Add all to cart once and check the cart total, then empty the cart; open the PO quote link.
