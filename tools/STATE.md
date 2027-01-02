@@ -368,3 +368,6 @@ Full record: project doc claude/cgap-dec31-amazon-shopify-work.md, section "Even
 ## 11:27 PM Central, Jan 1 2027: first 25 emails APPROVED for Monday Jan 4, 8:20 AM
 - Joseph 11:15 PM: "Yes that's fine. Send on Monday". Files: water/first25.json, email_subject.txt, email_body.txt. Reminder trig_01Q3pwfDrbhxTe18SzHbv8k9.
 - Sender: joseph@cgapenterprises.com in Gmail on the laptop's Chrome. Google wants the password again; the sign-in card timed out at 11:26 PM. Joseph has to sign in before Monday.
+
+## 11:34 PM Central, Jan 1 2027: CGAP mailbox is connected
+- Joseph swapped the Gmail connection: it is now joseph@cgapenterprises.com (checked). Monday's 25 emails go through the Gmail connector (mcp__Gmail__send_message, plain text body from water/email_body.txt, no includeSignature), not through Chrome. Check the account again with an in:sent search right before sending.
