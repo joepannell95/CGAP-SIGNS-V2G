@@ -364,3 +364,7 @@ Full record: project doc claude/cgap-dec31-amazon-shopify-work.md, section "Even
 - Joseph 10:01 PM: email must ask for nothing, "The website should handle everything." Email draft 3 is in claude/cgap-water-kits.md. NOTHING SENT.
 - Page 171096834292 (still hidden) opens with a count list (ul data-kit-count), script CGAP-CAST water-kits-page commit fa20efe42cbafd383e94957b6fcad5b233c2df25. Source water/page/body.html, kits.js, test t2.py. Total checked against the real PO Quote Builder: 6 wells, 4 tanks, 1 chemical room = $1,550.31 on both.
 - URL redirect /water goes to the page. At 12:15 check after publishing: open cgapindustries.com/water, count list shows 9 rows (2 need the new 24 sign kits), press Add all to cart once and check the cart total, then empty the cart; open the PO quote link.
+
+## 11:27 PM Central, Jan 1 2027: first 25 emails APPROVED for Monday Jan 4, 8:20 AM
+- Joseph 11:15 PM: "Yes that's fine. Send on Monday". Files: water/first25.json, email_subject.txt, email_body.txt. Reminder trig_01Q3pwfDrbhxTe18SzHbv8k9.
+- Sender: joseph@cgapenterprises.com in Gmail on the laptop's Chrome. Google wants the password again; the sign-in card timed out at 11:26 PM. Joseph has to sign in before Monday.
