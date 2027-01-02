@@ -16,4 +16,5 @@ Object.assign(window.__a27Meta.find(m => m.f === "A27_Shopify_09.csv"), { f: "A2
 const RW = 'https://raw.githubusercontent.com/joepannell95/CGAP-SIGNS-V2G/1a6e4cdc3dc09e888af99ded180ba0f979461a35/shop-w/';
 const mw = await (await fetch(RW + 'meta.json', { cache: 'no-store' })).json(); mw.forEach((m, k) => { window.__a27Meta[9 + k] = { ...m, raw: RW }; });
 const prev = window.__a27Open; window.__a27Open = async m => { if (m.raw) window.__a27Raw = m.raw; const t = await prev(m); if (/already in progress/i.test(t)) throw 'import already in progress'; return t };
+// Jan 2 2027, 11:30 AM: gen/fix_hook.js (load after this and hide_hook.js) adds the 13 corrected-sign files after A27_10_w, so the list is 76 long and the last index is 75.
 'list ready: ' + window.__a27Meta.length
