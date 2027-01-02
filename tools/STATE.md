@@ -483,3 +483,12 @@ Full record: project doc claude/cgap-dec31-amazon-shopify-work.md, section "Even
 - ANOTHER CHAT is working on the store too today: categories, guide pages and article search titles (project doc claude/cgap-google-questions.md). Don't touch those.
 - WAITING ON JOSEPH: the 25,029 misfit signs (asked 2:55, 6:30, 8:20, 11:32 AM), Gmail sign-in.
 - Next: 2:10 PM check, trig_01XtycoMJZvWtheiYuYF93TD.
+
+## 2:20 PM Central, Jan 2 2027
+- AMAZON, CORRECTED SIGNS: all 7 wording files in, 60,353 rows, none refused (7 carry the "in 48 hour review" note). Stock files 1, 2, 3, 4, 7 done, 5 and 6 running, 2b (the 7 in review) sent 2:14 PM. Read back on Y062140, Y146757, Z014545, Z157546: quantity 200, new title, all photos live.
+- STORE: FixOn_01 about 3,300 of 5,000 in at 2:10 PM (31 a minute), drafts 15,444. Spot check A002967, A005983, A009084, A010850: live, new photos, new title, tags and search title right. Ends about 3:05 PM, then FixOn_02 (ends about 5:50 PM), FixOn_03 (about 8:35), FixOn_04 (about 10:40), then FixNew_01 to 09 (41,662) until about Sunday 8 PM. Then A27_11_w on.
+- RESTART STEPS for a new Products tab: (1) driver = eval(a27 gen/a27_shop_driver.js); (2) yz_chain.js in an async wrapper with "return" before 'list ready: '; (3) eval gen/hide_hook.js; (4) fix_hook.js in an async wrapper with "return" before 'fix hook armed, files '; (5) heartbeat loop writing cgap_a27_beat each minute; (6) __a27Drive(i, 75, true) if file i is importing, without true to start file i. localStorage cgap_a27_next = next index, cgap_fix = 'go' (no second test), cgap_hide = 'done'. Index 11 to 14 FixOn, 15 to 23 FixNew, 24 on the older files.
+- ACRYLONITRILE B0G5419G67: still no photo (fresh copy up since 11:03 AM).
+- GMAIL: not signed in.
+- WAITING ON JOSEPH: the 25,029, Gmail sign-in.
+- Next: 5:45 PM check.
