@@ -464,3 +464,11 @@ Full record: project doc claude/cgap-dec31-amazon-shopify-work.md, section "Even
 - ALL 60,355 CORRECTED SIGNS DRAWN and pushed (branch fix2, 13 folders, 120,710 photos, none missing). 24 random ones looked at, fine.
 - Amazon's file check run on Corrected_Wording_7 and _1 (check only, nothing sent). See send.js.
 - WAITING FOR JOSEPH'S YES to put them back. Order when he says yes: (1) Amazon text and photos, __fix(1..7,true), stock still 0; (2) read results, look at 5; (3) stock feed quantity 200, handling 2; (4) store: test 4 pages of FixOn_01 first, then FixOn 1 to 4, then FixNew 1 to 9, one import at a time in the loader, after the file that is loading.
+
+## 11:30 AM Central, Jan 2 2027: PUTTING THE CORRECTED SIGNS BACK (Joseph said "Yes" at 11:22 AM)
+- His yes covers the 60,355 corrected signs: new photos and wording on Amazon first, then stock 200 each, then the website. It does NOT cover the other 25,029 (he was told to say "take them down").
+- AMAZON step 1: window.__fxrun in Seller Central tab 761505667 sends Corrected_Wording_1..7_of_7.txt, one every 72 s from 11:22 AM, log window.__fxlog. Stock still 0.
+- AMAZON step 2 (after reading results): eval amz/send.js from branch fix2, window.__fixStock(n, skip) for n = 1 to 7 (quantity 200, handling 2), skip = Set of SKUs refused.
+- WEBSITE: gen/fix_hook.js on a27 (load AFTER driver, yz_chain, hide_hook, in an async wrapper with "return" before 'fix hook armed'). List is now 76 files, LAST INDEX 75: index 10 A27_10_w, 11 to 14 FixOn_01 to 04, 15 to 23 FixNew_01 to 09, 24 on = A27_11_w to YZ_43_w. Drive(10,75,true).
+  After A27_10_w it runs a 4-page test (FixOn_test4.csv: a000005, a008497, y008651, y159794), then waits up to 3 hours for window.__fixGo=true. CHECK THE 4 through the connector first: status ACTIVE, 6 channels, price 29.99, 2 photos (r3), new title and text, one variant. Then set __fixGo=true.
+- Time: 60,355 at about 31 to 45 a minute is 22 to 32 hours on the website.
