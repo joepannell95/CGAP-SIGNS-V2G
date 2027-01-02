@@ -371,3 +371,10 @@ Full record: project doc claude/cgap-dec31-amazon-shopify-work.md, section "Even
 
 ## 11:34 PM Central, Jan 1 2027: CGAP mailbox is connected
 - Joseph swapped the Gmail connection: it is now joseph@cgapenterprises.com (checked). Monday's 25 emails go through the Gmail connector (mcp__Gmail__send_message, plain text body from water/email_body.txt, no includeSignature), not through Chrome. Check the account again with an in:sent search right before sending.
+
+## 11:40 PM Central, Jan 1 2027 check-in
+- STORE: A27_08 at 47,302 of 48,034 at 11:33 PM, ends about 11:57 PM. Loader awake.
+- AMAZON: specs b047 to b062 (60462 to 60477) finished: 150,000 or so rows, all accepted but 2. V528719 (B0HT7VW5S4) PT02 is live. b063 on still in line, about 20 min a file, b084 about 6 to 7 AM, then 60500 to 60511, then the 12 A series discount files.
+- CODE 100238 in 60476 (b061): one sign, CGAP-Y091109-812 (B0HTS9M4SM, NOTICE Guest Parking). Looked at: the photo is ordinary, PT02 is live, listing Active. Not a pattern (1 of about 9,600). Nothing stopped.
+- 99300 in 60467 (b052): CGAP-V606751-812 (B0HT8Z7P8M), Amazon does not like a claim in its old bullets and description. Listing Active, photo live. It is in the V584 to V609 cut-off group, so fix its text with those if Joseph says yes.
+- NEXT: 12:15 AM reminder (water kits) also counts A27_08 (48,034) and sees A27_09 running, then set the next loader check.
