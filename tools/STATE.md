@@ -436,3 +436,14 @@ Full record: project doc claude/cgap-dec31-amazon-shopify-work.md, section "Even
 - ACCOUNT HEALTH badge on Seller Central says Healthy (it was At Risk Dec 31).
 - STILL WAITING ON JOSEPH: the 25,029 misfit signs (asked 2:55 AM), the Gmail sign-in.
 - Next: 8:10 AM check.
+
+## 8:20 AM Central, Jan 2 2027 check-in
+- STORE: hide parts 1 to 3 done (14,104 of 18,731), part 4 started 8:02 AM, ends about 9:45 AM, then A27_10_w (4,891 signs) starts by itself and ends about 12:30 PM. Tabs all alive: store 761505632, Seller Central 761505635, Gmail sign-in 761505642 (still NOT signed in). Tabs die about 2 hours after the last turn, so the store tab needs a visit by 12:30 PM.
+- AMAZON TAKE DOWN DONE: Close_Wording_Check 1 to 7 (60525 to 60531) all in, 64,992 rows, 0 refused (6 rows say "in 48 hour review"). Quantity reads 0, handling 2 on Y000125, Y117257, Z052852, Z111162. Manage Inventory: 1,015,624 listings, 65,300 in "Activate listings" (out of stock).
+- 112 CUT-OFF SIGNS DONE: 60524 112 of 112, title and first bullet match on 5 of 5 read. Photos were already live.
+- BEST SELLER PACKS: 60532 parents 63 of 63 in (note 8007 on every row is stale, from the earlier failure). CGAP-PK-B0GDX9SML8 = parent ASIN B0HYSL3KP4, shows Variations (5), so the packs linked by themselves. Sent Attach_Best_Sellers_Singles_63.txt at 8:14 AM: only the 63 singles (not the 378 rows). CHECK: 63 in, and the family shows 6.
+- PHOTOS: Z121827 and Z121829 live now. ACRYLONITRILE B0G5419G67 still "No image available" 2 hours after the new upload (Amazon says up to 24 hours). Never sold. If still blank on Jan 3, try the main photo again or read the reason in Manage images, Submission Status.
+- CORRECTED WORDING, DRAFT (rules/fixw.py, draw4.py, fixed_draft.json.gz on a27, commit 5e8e3d30f): place / danger / TWO instructions that answer it, four lines under the header. 60,738 of the 64,992 get a new wording that repeats nothing; 4,254 have no sensible wording left (ovens, tanks, booths, scales) and would stay down. Of the 25,029 second group, 18,623 fixed and 6,406 not. Amputation and crush only on machines that cut, press or roll. Samples sent to Joseph: rules/corrected-sign-samples.png. NOT UP. Needs his yes, and ideally a safety professional's look at the rule sheet.
+  OPEN: titles at 75 characters repeat on 66,542 of 79,361 signs, because two instructions don't fit. Needs a shorter pattern before any feed.
+- STILL WAITING ON JOSEPH: 25,029 misfit signs (asked 2:55 and 6:30 AM), Gmail sign-in, the samples.
+- Next: 12:20 PM check.
